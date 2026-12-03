@@ -52,6 +52,16 @@ def specs() -> list[Path]:
     return [p for *_, p in sorted(items)]
 
 
+def tidy(folder: Path) -> None:
+    """After upload, drop the render intermediates (~10 MB a Short); keep spec, voice and video."""
+    import shutil
+    if not (folder / "spec.json").exists() or '"daily-bread"' not in (folder / "spec.json").read_text():
+        return
+    for f in folder.glob("slide*"):
+        f.unlink(missing_ok=True)
+    shutil.rmtree(folder / ".chrome", ignore_errors=True)
+
+
 def main() -> None:
     import fcntl
     PROD.mkdir(parents=True, exist_ok=True)
@@ -64,6 +74,9 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--render-only", action="store_true")
     ap.add_argument("--max-uploads", type=int, default=5)
+    # A year of specs at ~3 min per render would hold the lock for most of a day, so each
+    # run renders only the next few (earliest publish dates first).
+    ap.add_argument("--max-renders", type=int, default=12)
     a = ap.parse_args()
     # The Mac may wake for the 09:15 run before Wi-Fi reconnects (14 Nov 2026: every upload
     # failed on DNS). Wait up to 10 minutes for the network before doing anything.
@@ -79,13 +92,16 @@ def main() -> None:
         log("no internet connection after 10 minutes; exiting")
         return
     now = dt.datetime.now(dt.timezone.utc)
-    uploads = 0
+    uploads = renders = 0
     for p in specs():
         s = json.loads(p.read_text())
         video = p.parent / s.get("output", "video.mp4")
         if s.get("youtube_id"):
             continue
         if not video.exists():
+            if renders >= a.max_renders:
+                continue
+            renders += 1
             try:
                 RENDERERS[s.get("kind", "daily-bread")](str(p))
                 log(f"rendered {p.parent.name}")
@@ -102,6 +118,7 @@ def main() -> None:
             yt_publish.main(str(p))
             uploads += 1
             log(f"uploaded {p.parent.name} -> {json.loads(p.read_text()).get('youtube_id')}")
+            tidy(p.parent)
         except HttpError as e:
             msg = str(e).lower()
             if "quota" in msg or "uploadlimitexceeded" in msg or "exceeded the number of videos" in msg:
