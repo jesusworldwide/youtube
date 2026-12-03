@@ -1,0 +1,173 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 31 Mar 2027 (Palm Sunday 21, Good Friday 26, Easter 28)",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-03-01",
+      "type": "image",
+      "image": {
+        "verse": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.",
+        "ref": "Psalm 121:1-2 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to March, family! 🌄 Whatever this month holds, our help comes from the LORD.\n\nType \"My help is the LORD\" to claim it 👇\n\n#JesusWorldwide #NewMonth #Psalms",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "quiz",
+      "text": "📖 Lent Quiz! How many days did Jesus fast in the wilderness?",
+      "options": [
+        "Forty",
+        "Seven",
+        "Twelve",
+        "Three"
+      ],
+      "answer": 0,
+      "explanation": "\"And when he had fasted forty days and forty nights, he was afterward an hungred\" (Matthew 4:2). He overcame every temptation with the Word of God 📖",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-06",
+      "type": "video",
+      "video_id": "iURvQI_Cw_4",
+      "text": "Halfway through Lent and feeling tired? Come and \"Rest in You\" this Saturday 🕊️\n\nWho do you want to share this song with? Tag them 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "text",
+      "text": "🙏 Prayer wall: halfway through Lent\n\n\"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.\" (Matthew 7:7, KJV)\n\nWhat are you asking God for? Leave your request below, and if you see one, reply \"Praying\" 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "image",
+      "image": {
+        "verse": "The LORD is my shepherd; I shall not want.",
+        "ref": "Psalm 23:1 (KJV)",
+        "theme": "night",
+        "label": "Midweek Reminder"
+      },
+      "text": "Midweek reminder: you are led, fed and cared for by the Good Shepherd 💙\n\nShare this with someone who needs it today.\n\n#JesusWorldwide #DailyBread #Psalm23",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-13",
+      "type": "video",
+      "video_id": "mWVuzroEzZA",
+      "text": "\"A new heart also will I give you\" (Ezekiel 36:26) ✨ Saturday worship with \"New Heart, Gentle Spirit\".\n\nWhat is God making new in you this season? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "text_poll",
+      "text": "Easter is coming 🌿 Which part of the Easter story moves you most?",
+      "options": [
+        "Palm Sunday",
+        "The Last Supper",
+        "The cross",
+        "The empty tomb"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "quiz",
+      "text": "📖 Palm Sunday Quiz! What did the crowd take to greet Jesus as He came into Jerusalem?",
+      "options": [
+        "Branches of palm trees",
+        "Olive oil lamps",
+        "Silver trumpets",
+        "Golden crowns"
+      ],
+      "answer": 0,
+      "explanation": "They \"took branches of palm trees, and went forth to meet him, and cried, Hosanna\" (John 12:13). Tomorrow is Palm Sunday. Let's lift our praise to the King 🌿",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-21",
+      "type": "image",
+      "image": {
+        "verse": "Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.",
+        "ref": "Matthew 21:9 (KJV)",
+        "theme": "praise",
+        "label": "Palm Sunday"
+      },
+      "text": "Hosanna! 🌿 Happy Palm Sunday, family. Holy Week begins today.\n\nType \"Hosanna\" and lift up the King with us 👇\n\n#JesusWorldwide #PalmSunday #HolyWeek",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "image_poll",
+      "text": "Holy Week 🙏 Which word is holding your heart this week?",
+      "options": [
+        {
+          "label": "Grace",
+          "image": {
+            "theme": "praise",
+            "title": "Grace",
+            "sub": "Holy Week 2027"
+          }
+        },
+        {
+          "label": "Mercy",
+          "image": {
+            "theme": "deep",
+            "title": "Mercy",
+            "sub": "Holy Week 2027"
+          }
+        },
+        {
+          "label": "Redeemed",
+          "image": {
+            "theme": "night",
+            "title": "Redeemed",
+            "sub": "Holy Week 2027"
+          }
+        },
+        {
+          "label": "Victory",
+          "image": {
+            "theme": "sunrise",
+            "title": "Victory",
+            "sub": "Holy Week 2027"
+          }
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-26",
+      "type": "image",
+      "image": {
+        "verse": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+        "ref": "Isaiah 53:5 (KJV)",
+        "theme": "deep",
+        "label": "Good Friday"
+      },
+      "text": "Good Friday ✝️ He was wounded for us. He carried what we could not.\n\nTake a quiet moment today to thank Jesus for the cross. Type \"Thank You, Jesus\" below 🙏\n\n#JesusWorldwide #GoodFriday #HolyWeek",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-28",
+      "type": "image",
+      "image": {
+        "verse": "He is not here: for he is risen, as he said.",
+        "ref": "Matthew 28:6 (KJV)",
+        "theme": "sunrise",
+        "label": "He Is Risen"
+      },
+      "text": "HE IS RISEN! 🎉🙌🏾 Happy Easter, family!\n\nThe tomb is empty and Jesus is alive. Reply \"He is risen indeed!\" and share the good news with someone today 👇\n\n#JesusWorldwide #Easter #HeIsRisen",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "text",
+      "text": "March testimony time! 🙌\n\n\"But thanks be to God, which giveth us the victory through our Lord Jesus Christ.\" (1 Corinthians 15:57, KJV)\n\nWe've walked through Lent and celebrated the risen King. What has God done for you this month? Testify below 👇",
+      "status": "scheduled"
+    }
+  ]
+}

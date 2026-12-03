@@ -1,0 +1,161 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 27 Feb 2027 (Lent begins 10 Feb)",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-02-01",
+      "type": "image",
+      "image": {
+        "verse": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+        "ref": "Psalm 118:24 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to February, family! 🌅 A brand-new month the LORD has made.\n\nType \"I will rejoice\" and receive this month with gladness 👇\n\n#JesusWorldwide #NewMonth #Psalms",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Who was swallowed by a great fish?",
+      "options": [
+        "Jonah",
+        "Elijah",
+        "Peter",
+        "Daniel"
+      ],
+      "answer": 0,
+      "explanation": "The LORD had prepared a great fish to swallow up Jonah, and he was in its belly three days and three nights (Jonah 1:17). Even there, God heard his prayer 🐋",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-06",
+      "type": "video",
+      "video_id": "L22Qg-HmISQ",
+      "text": "What He promised, He will do 🙌 Saturday worship with \"He Will Do It\".\n\nWhat are you trusting God to do this year? Write it below and we'll agree with you 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "text_poll",
+      "text": "Monday prayer check-in 🙏 Where do you most need God to move this week?",
+      "options": [
+        "Family",
+        "Work or school",
+        "Health",
+        "Finances"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "text",
+      "text": "🕊️ Ash Wednesday: Lent begins today\n\n\"Create in me a clean heart, O God; and renew a right spirit within me.\" (Psalm 51:10, KJV)\n\nFor the next 40 days, let's draw near to Jesus together. What are you laying down this Lent, and what are you picking up? Share below 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "image_poll",
+      "text": "Lent has begun 🙏 What will you focus on these 40 days?",
+      "options": [
+        {
+          "label": "Prayer",
+          "image": {
+            "theme": "night",
+            "title": "Prayer",
+            "sub": "My Lent focus"
+          }
+        },
+        {
+          "label": "Fasting",
+          "image": {
+            "theme": "deep",
+            "title": "Fasting",
+            "sub": "My Lent focus"
+          }
+        },
+        {
+          "label": "Scripture",
+          "image": {
+            "theme": "sunrise",
+            "title": "Scripture",
+            "sub": "My Lent focus"
+          }
+        },
+        {
+          "label": "Giving",
+          "image": {
+            "theme": "field",
+            "title": "Giving",
+            "sub": "My Lent focus"
+          }
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-14",
+      "type": "image",
+      "image": {
+        "verse": "We love him, because he first loved us.",
+        "ref": "1 John 4:19 (KJV)",
+        "theme": "praise",
+        "label": "Loved First"
+      },
+      "text": "Happy Valentine's Day, family ❤️ Before anyone else loved you, He did.\n\nTag someone who needs to know they are loved by God today 👇\n\n#JesusWorldwide #GodsLove #ValentinesDay",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! What did the boy bring that Jesus used to feed the five thousand?",
+      "options": [
+        "Five barley loaves and two small fishes",
+        "Seven loaves and a basket of figs",
+        "Manna and quail",
+        "Bread and wine"
+      ],
+      "answer": 0,
+      "explanation": "\"There is a lad here, which hath five barley loaves, and two small fishes\" (John 6:9). In Jesus' hands, a little became more than enough 🍞🐟",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-20",
+      "type": "video",
+      "video_id": "GrIfUy1n0UY",
+      "text": "\"Thou wilt keep him in perfect peace, whose mind is stayed on thee\" (Isaiah 26:3) 🕊️ Rest your mind this Saturday with \"Perfect Peace\".\n\nWhere are you listening from? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "image",
+      "image": {
+        "verse": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+        "ref": "Matthew 11:28 (KJV)",
+        "theme": "field",
+        "label": "Monday Rest"
+      },
+      "text": "Heavy start to the week? Jesus says: come 🤲🏾\n\nDrop a 🙏 if you're bringing your burdens to Him today.\n\n#JesusWorldwide #MondayMotivation #Rest",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "text_poll",
+      "text": "Help us plan our next songs 🥁 Which sound do you want more of?",
+      "options": [
+        "Highlife praise",
+        "Afrobeats worship",
+        "Slow soaking worship",
+        "Choir style"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-27",
+      "type": "text",
+      "text": "February testimony time! 🙌\n\n\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\" (Psalm 136:1, KJV)\n\nWhat has God done for you this month? Big or small, testify below 👇 Your story could be the encouragement someone needs.",
+      "status": "scheduled"
+    }
+  ]
+}
