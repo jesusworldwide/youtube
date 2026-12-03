@@ -42,6 +42,24 @@ launchctl load ~/Library/LaunchAgents/com.jesusworldwide.studio.plist
 Runs `queue_run.py` every day at 9:15 am and 3 pm (YouTube's upload cap is a rolling 24 hours, so the second run picks up what the first could not), and catches up after the Mac wakes. To remove it:
 `launchctl unload ~/Library/LaunchAgents/com.jesusworldwide.studio.plist && rm ~/Library/LaunchAgents/com.jesusworldwide.studio.plist`
 
+## Long videos and other Shorts (2027)
+The whole year is planned in `studio/long_specs.py` and written out as [`content/CALENDAR-2027.md`](../content/CALENDAR-2027.md).
+```bash
+cd studio
+.venv/bin/python long_specs.py --check      # parse every script, report problems, write nothing
+.venv/bin/python long_specs.py --calendar   # write/refresh specs + the calendar
+.venv/bin/python scripture_check.py         # every on-screen quote word for word against the KJV
+```
+| Kind | Renderer | Specs | Made from |
+|---|---|---|---|
+| `narrated` (16:9) | `make_narrated.py` | `production/long/<date>-<slug>/` | Bible Stories and specials (`## Beat` scripts with `>` narration and scripture cards), teachings (`### n.` sections), soaking sets (songs + KJV readings) |
+| `daily-bread` with `label` | `make_short.py` | `production/shorts/<date>-<slug>/` | the `## Short` block at the end of each script, published 2 days after its long video |
+| `song-short` (9:16) | `make_song_short.py` | `production/shorts/<date>-song-<song>/` | `SONG_CLIPS`: a 40-second moment from a released song with a KJV verse |
+
+Narrated videos: AI narration per section, title, section and scripture cards (a card appears while its verse is read), word-timed captions, our song as intro, outro and (for stories) a soft vocal-reduced bed, chapters filled into the description, thumbnail. A 10-minute episode renders in about 7 minutes.
+Edit a script in `content/` and re-run `long_specs.py`: specs not yet uploaded are rewritten and re-rendered; uploaded ones are never touched.
+The queue renders at most 15 videos ahead of what's uploaded and for at most 90 minutes a run, and skips (logging `WAITING`) any spec whose song audio isn't in `songs /` yet.
+
 ## Choices baked in
 | Setting | Value | Why |
 |---|---|---|

@@ -182,7 +182,9 @@ def slide_html(spec: dict, s: dict, th: dict) -> str:
     ring = lambda x, y, r, o: (f'<div class="ring" style="left:{x}px;top:{y}px;width:{r}px;height:{r}px;'
                                f'opacity:{o}"></div>')
     deco = ring(-220, -160, 620, .35) + ring(760, 120, 520, .25) + ring(-180, 1480, 560, .22) + ring(820, 1500, 480, .3)
-    label = f'<div class="label">Daily Bread · {e(spec["date"][8:].lstrip("0"))} {e(month_name(spec["date"]))}</div>'
+    # companion Shorts (Bible Stories, teachings, specials) set their own label and call to action
+    label_text = spec.get("label") or f'Daily Bread · {spec["date"][8:].lstrip("0")} {month_name(spec["date"])}'
+    label = f'<div class="label">{e(label_text)}</div>'
     if s["kind"] == "hook":
         body = f'<div class="logo big">{LOGO}</div><div class="hook">{e(spec["hook"])}</div>{label}'
     elif s["kind"] == "verse":
@@ -196,7 +198,7 @@ def slide_html(spec: dict, s: dict, th: dict) -> str:
         body = f'{label}<div class="beat" style="font-size:{size}px">{e(t)}</div>'
     else:
         body = (f'<div class="logo">{LOGO}</div><div class="word">Jesus Worldwide</div>'
-                f'<div class="cta">Follow for Daily Bread<br>every morning 🙏</div><div class="handle">@JesusIsWorldwide</div>')
+                f'<div class="cta">{spec.get("cta_html") or "Follow for Daily Bread<br>every morning 🙏"}</div><div class="handle">@JesusIsWorldwide</div>')
     return f'<section class="s {s["kind"]}">{deco}<div class="inner">{body}</div></section>'
 
 

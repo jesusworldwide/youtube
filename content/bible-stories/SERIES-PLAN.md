@@ -47,7 +47,7 @@ One narrated story a week for 26 weeks. Each episode goes out twice: as a long-f
 
 ## 4. The 26 episodes
 
-**Schedule:** every **Tuesday at 7:00 pm GMT** (8 pm Lagos, 10 pm Nairobi, 2 pm New York), matching the weekly rhythm in [`GROWTH-STRATEGY.md`](../../GROWTH-STRATEGY.md) and leaving Friday free for music premieres. Start on **Tue 1 December 2026** and finish 26 weeks later, in late May 2027. If production needs more time, start on Tue 5 January 2027 instead; episodes 25–26 can still be brought forward as Easter specials (Easter Sunday is 28 March 2027).
+**Schedule:** every **Tuesday at 7:00 pm GMT** (8 pm Lagos, 10 pm Nairobi, 2 pm New York), matching the weekly rhythm in [`GROWTH-STRATEGY.md`](../../GROWTH-STRATEGY.md) and leaving Friday free for music premieres. **Scheduled (Dec 2026): Tue 5 January to Tue 15 June 2027** (see [`CALENDAR-2027.md`](../CALENDAR-2027.md)), with Season 2 on Acts from 14 September. The original plan was:  start on Tue 1 December 2026 and finish 26 weeks later, or start on Tue 5 January 2027 instead; episodes 25–26 can still be brought forward as Easter specials (Easter Sunday is 28 March 2027).
 
 **Holy Week option:** Easter 2027 falls on **Sunday 28 March**. Record episodes 25 and 26 early and premiere them as **Easter specials** on Good Friday (26 March) and Easter Sunday (28 March). They keep their numbers and go back into the playlist in order. Episode 22 (the birth of Jesus) can be pushed again at Christmas 2027.
 
@@ -132,7 +132,8 @@ YouTube requires us to say whether a video is **made for kids**. Videos marked m
 ### An honest note on AI
 
 - **AI-assisted illustrations are fine** if we tell people. If a still or animation was made or substantially altered with AI and looks realistic, tick **"Altered or synthetic content"** when uploading (YouTube Studio → Details → *Altered content*: Yes). Also add one line to the description: *"Some illustrations in this video were created with the help of AI tools."* Have a person check every AI image for errors (extra fingers, wrong details, things the Bible doesn't say) and for respectful depictions.
-- **The narration must be a real human voice.** No AI voice clones or text-to-speech narrator. A real person telling the story is the heart of this series. It's what makes it trustworthy and warm, and it keeps us clear of YouTube's rules on synthetic media.
+- **Update (Dec 2026): the ministry has no team and chose an AI voice (`en-US-AndrewNeural`) for every video**, so episodes are narrated by that voice over branded scripture and title cards, and every description says so. The original guidance below is kept for when a human narrator becomes possible.
+- **Original guidance: the narration must be a real human voice.** No AI voice clones or text-to-speech narrator. A real person telling the story is the heart of this series. It's what makes it trustworthy and warm, and it keeps us clear of YouTube's rules on synthetic media.
 - **Every episode must be written for real, not templated.** YouTube's monetisation policy on **inauthentic (repetitious or mass-produced) content** penalises channels that publish near-identical videos with the words swapped. The *format* repeats every week, and that's fine. But the script, the story beats, the applications, the prayer and the illustrations must be written fresh for each passage by a person who has read the passage. AI can help with research, outlines or proofreading, but a person writes and owns the final script, and every scripture quote is checked word for word against the KJV or WEB.
 
 ### Scripture and content rules (every episode)

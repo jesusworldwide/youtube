@@ -21,10 +21,14 @@ import google.auth.exceptions
 import httplib2
 
 import make_long
+import make_narrated
 import make_short
+import make_song_short
 import yt_publish
 
-RENDERERS = {"daily-bread": make_short.main, "music-video": make_long.main, "compilation": make_long.main}
+RENDERERS = {"daily-bread": make_short.main, "music-video": make_long.main, "compilation": make_long.main,
+             "narrated": make_narrated.main, "song-short": make_song_short.main}
+LONG = ("music-video", "compilation", "narrated")
 
 ROOT = Path(__file__).resolve().parent.parent
 PROD = ROOT / "production"
@@ -41,13 +45,16 @@ def log(msg: str) -> None:
 
 def specs() -> list[Path]:
     """Upload order (the channel's daily upload cap is the bottleneck): anything going public
-    within 3 days first, then music releases (so they're scheduled on YouTube early), then by date."""
-    soon = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    within 3 days first, then long videos due within 6 weeks (so they're scheduled on YouTube
+    early and their premiere pages exist), then everything by publish date."""
+    now = dt.datetime.now(dt.timezone.utc)
+    soon = (now + dt.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    weeks6 = (now + dt.timedelta(days=42)).strftime("%Y-%m-%dT%H:%M:%SZ")
     items = []
     for p in sorted(PROD.glob("*/*/spec.json")):
         s = json.loads(p.read_text())
         pub = s["youtube"].get("publish_at", "")
-        rank = 0 if pub <= soon else 1 if s.get("kind") in ("music-video", "compilation") else 2
+        rank = 0 if pub <= soon else 1 if s.get("kind") in LONG and pub <= weeks6 else 2
         items.append((rank, pub, p))
     return [p for *_, p in sorted(items)]
 
@@ -55,11 +62,17 @@ def specs() -> list[Path]:
 def tidy(folder: Path) -> None:
     """After upload, drop the render intermediates (~10 MB a Short); keep spec, voice and video."""
     import shutil
-    if not (folder / "spec.json").exists() or '"daily-bread"' not in (folder / "spec.json").read_text():
-        return
-    for f in folder.glob("slide*"):
-        f.unlink(missing_ok=True)
     shutil.rmtree(folder / ".chrome", ignore_errors=True)
+    for f in [*folder.glob("slide*"), *folder.glob("_*.html"), *folder.glob("card.*")]:
+        f.unlink(missing_ok=True)
+
+
+def audio_missing(s: dict) -> list[str]:
+    """Song files a spec needs that aren't here yet (e.g. new songs waiting on the owner)."""
+    files = [t["file"] for t in s.get("tracks", [])] + [seg["song"]["file"] for seg in s.get("segments", []) if seg.get("song")]
+    if s.get("kind") == "song-short":
+        files.append(s["song"]["file"])
+    return [f for f in files if not Path(f).exists()]
 
 
 def main() -> None:
@@ -77,6 +90,10 @@ def main() -> None:
     # A year of specs at ~3 min per render would hold the lock for most of a day, so each
     # run renders only the next few (earliest publish dates first).
     ap.add_argument("--max-renders", type=int, default=12)
+    # Don't render far ahead of what can be uploaded (uploads are capped by quota): scripts edited
+    # later still get picked up, and the disk doesn't fill with waiting videos.
+    ap.add_argument("--render-ahead", type=int, default=15)
+    ap.add_argument("--render-minutes", type=int, default=90)
     a = ap.parse_args()
     # The Mac may wake for the 09:15 run before Wi-Fi reconnects (14 Nov 2026: every upload
     # failed on DNS). Wait up to 10 minutes for the network before doing anything.
@@ -92,18 +109,27 @@ def main() -> None:
         log("no internet connection after 10 minutes; exiting")
         return
     now = dt.datetime.now(dt.timezone.utc)
+    started = time.monotonic()
     uploads = renders = 0
-    for p in specs():
+    order = specs()
+    waiting = sum(1 for p in order if not json.loads(p.read_text()).get("youtube_id")
+                  and (p.parent / json.loads(p.read_text()).get("output", "video.mp4")).exists())
+    for p in order:
         s = json.loads(p.read_text())
         video = p.parent / s.get("output", "video.mp4")
         if s.get("youtube_id"):
             continue
+        missing = audio_missing(s)
+        if missing:
+            log(f"WAITING {p.parent.name}: audio not here yet ({', '.join(Path(m).name for m in missing)})")
+            continue
         if not video.exists():
-            if renders >= a.max_renders:
+            if renders >= a.max_renders or waiting >= a.render_ahead or time.monotonic() - started > a.render_minutes * 60:
                 continue
             renders += 1
             try:
                 RENDERERS[s.get("kind", "daily-bread")](str(p))
+                waiting += 1
                 log(f"rendered {p.parent.name}")
             except BaseException as e:  # keep the queue going
                 log(f"RENDER FAILED {p.parent.name}: {e!r}")
@@ -117,6 +143,7 @@ def main() -> None:
         try:
             yt_publish.main(str(p))
             uploads += 1
+            waiting -= 1
             log(f"uploaded {p.parent.name} -> {json.loads(p.read_text()).get('youtube_id')}")
             tidy(p.parent)
         except HttpError as e:

@@ -262,21 +262,7 @@ In Episode 1 we go back to the very beginning: darkness and light, sea and land,
 📖 Read along: Genesis 1–2 · John 1:1–3, 14 · Psalm 139:14 · 2 Corinthians 4:6
 
 ⏱️ Chapters
-0:00 Intro
-0:28 Welcome under the mango tree
-1:09 "In the beginning"
-1:26 Day 1: Let there be light
-2:13 Days 2 & 3: Sky, sea and land
-2:52 Day 4: Sun, moon and stars
-3:27 Days 5 & 6: Fish, birds and animals
-4:07 Made in God's image
-4:57 Dust, breath and the Garden of Eden
-6:14 Naming the animals and the first woman
-7:13 The seventh day
-7:34 Where is Jesus in this story?
-8:38 What this teaches us
-10:05 Prayer
-10:37 Next week
+{CHAPTERS}
 
 🎧 Listen as a podcast: search "Under the Mango Tree: Bible Stories" on Spotify, YouTube Podcasts or Apple Podcasts.
 🎵 Music: "How Great You Are" by Jesus Worldwide
@@ -284,7 +270,7 @@ In Episode 1 we go back to the very beginning: darkness and light, sea and land,
 💬 Tell us in the comments: what is your favourite thing God created? And where are you watching from? 🌍
 
 Scripture quotations are from the King James Version (public domain).
-[If applicable:] Some illustrations in this video were created with the help of AI tools.
+Narration voice and visuals produced with AI tools by Jesus Worldwide. Scripture quotations are from the King James Version (public domain).
 
 #BibleStories #JesusWorldwide #CreationStory #Genesis #BibleStoriesForKids #GhanaGospel #SundaySchool
 ```
@@ -302,3 +288,21 @@ bible stories, creation story, in the beginning, genesis 1, genesis 2, bible sto
 - **Pinned comment:** "In the beginning God created the heaven and the earth." Genesis 1:1 (KJV). Where are you listening from? 🌍
 - **Short to cut:** "He made the stars also" (Beat 7, 2:52–3:27), vertical, with a night-sky visual and captions.
 - **Chapter times** are estimates from the script. Check them against the final edit before publishing.
+
+---
+
+## Short
+
+### Short · Under the Mango Tree · He made the stars also
+- **Title:** He Made the Stars Also: Five Words for Billions #shorts #BibleStories
+- **Verse:** "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also." (Genesis 1:16, KJV)
+- **On-screen hook (first 1 second, max 7 words):** Billions of stars. Five words.
+- **Script (spoken):** Look up on a clear night, far from the city lights. Billions upon billions of stars. And how does the Bible describe God making them? "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also." Five words for all those stars. That is how great our God is. And the same God who made the stars made you, on purpose. The full story is on our channel.
+- **On-screen text beats:**
+  - Billions of stars
+  - "He made the stars also"
+  - Just five words
+  - He made you too
+- **Description:** The Bible tells of billions of stars in five words: "he made the stars also" (Genesis 1:16).
+What is your favourite thing God created?
+#JesusWorldwide #BibleStories #Genesis

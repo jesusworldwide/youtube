@@ -161,15 +161,7 @@ In Episode 1 of The Worship Life, a weekly Bible teaching series from Jesus Worl
 "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name." (Psalm 100:4, KJV)
 
 Chapters:
-0:00 The key to God's gate
-0:15 Welcome to The Worship Life
-0:45 Story: the gate in Adenta
-2:45 Psalm 100 read aloud
-4:00 Point 1: An invitation for everyone
-7:00 Point 2: Know who He is and whose you are
-11:00 Point 3: He is good, merciful and faithful
-14:30 Prayer: enter His gates today
-16:15 This week's challenge and "Gates of Praise"
+{CHAPTERS}
 
 This week's challenge:
 1. Say thanks out loud before you pick up your phone.
@@ -185,7 +177,7 @@ Did you pray with us today? Tell us in the comments. We would love to pray for y
 
 Subscribe to Jesus Worldwide for weekly Bible teaching and Afro gospel worship from Ghana to the world.
 
-Scripture quotations from the King James Version (public domain).
+Narration voice and visuals produced with AI tools by Jesus Worldwide. Scripture quotations are from the King James Version (public domain).
 
 #JesusWorldwide #BibleTeaching #TheWorshipLife
 
@@ -214,3 +206,21 @@ Scripture quotations from the King James Version (public domain).
 1. **~00:00 to 00:45:** "Every gate has a key. The key to God's gate is in your mouth."
 2. **~08:00 to 09:00:** "You are not self-made. And that is the best news you will hear today."
 3. **~12:45 to 13:45:** "Your situation changes. His mercy does not."
+
+---
+
+## Short
+
+### Short · The Worship Life · The key to God's gate
+- **Title:** The Key to God's Gate Is in Your Mouth #shorts #Psalm100
+- **Verse:** "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name." (Psalm 100:4, KJV)
+- **On-screen hook (first 1 second, max 7 words):** Every gate has a key.
+- **Script (spoken):** Every gate has a key. Some need a padlock key, some need a gateman, some need a password. But the gate into the presence of God? The key is already in your mouth. Psalm one hundred says: "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name." Jesus has opened the gate. Thanksgiving is how we walk in. So say it now: thank You, Lord. The full teaching is on our channel.
+- **On-screen text beats:**
+  - Every gate has a key
+  - The key is in your mouth
+  - Enter with thanksgiving
+  - Say it now: thank You
+- **Description:** Psalm 100:4 shows us the key to God's presence: thanksgiving.
+Watch Episode 1 of The Worship Life on our channel.
+#JesusWorldwide #TheWorshipLife #Psalm100

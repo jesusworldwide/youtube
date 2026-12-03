@@ -269,21 +269,7 @@ In Episode 2, a crafty serpent asks a question, Adam and Eve make a choice, and 
 📖 Read along: Genesis 3 · Galatians 4:4 · 1 John 3:8 · Luke 19:10 · 1 John 1:9 · Revelation 22:2
 
 ⏱️ Chapters
-0:00 Intro
-0:28 Welcome back & recap
-1:21 The serpent's question
-2:08 The woman's answer
-2:36 The lie: "Ye shall not surely die"
-3:22 The choice
-3:59 Fig leaves and hiding
-4:42 "Where art thou?"
-5:27 The blame game
-6:06 The first promise of a Saviour
-7:05 Coats of skins & the closed garden
-7:56 Where is Jesus in this story?
-8:53 What this teaches us
-10:11 Prayer
-10:42 Next week
+{CHAPTERS}
 
 🎧 Listen as a podcast: search "Under the Mango Tree: Bible Stories" on Spotify, YouTube Podcasts or Apple Podcasts.
 ▶️ Missed Episode 1? In the Beginning: [link]
@@ -292,7 +278,7 @@ In Episode 2, a crafty serpent asks a question, Adam and Eve make a choice, and 
 💬 Tell us in the comments: how do you make sure you know what God really said? And where are you watching from? 🌍
 
 Scripture quotations are from the King James Version (public domain).
-[If applicable:] Some illustrations in this video were created with the help of AI tools.
+Narration voice and visuals produced with AI tools by Jesus Worldwide. Scripture quotations are from the King James Version (public domain).
 
 #BibleStories #JesusWorldwide #AdamAndEve #Genesis #BibleStoriesForKids #GhanaGospel #SundaySchool
 ```
@@ -310,3 +296,21 @@ bible stories, adam and eve, garden of eden, genesis 3, the fall of man, the ser
 - **Pinned comment:** "Where art thou?" Genesis 3:9 (KJV). God still comes looking for us. Where are you listening from? 🌍
 - **Short to cut:** "Where art thou?" (Beat 9, 4:42–5:27). God came looking for the people who were hiding. Vertical, captions, 35–45 s.
 - **Chapter times** are estimates from the script. Check them against the final edit before publishing.
+
+---
+
+## Short
+
+### Short · Under the Mango Tree · Where art thou?
+- **Title:** Where Art Thou? God Came Looking for Them #shorts #BibleStories
+- **Verse:** "And the LORD God called unto Adam, and said unto him, Where art thou?" (Genesis 3:9, KJV)
+- **On-screen hook (first 1 second, max 7 words):** They hid. God came looking.
+- **Script (spoken):** Adam and Eve had disobeyed God, and they did what people still do. They hid among the trees. But God did not wait for them to find their own way back. He came looking. "And the LORD God called unto Adam, and said unto him, Where art thou?" God knew exactly where they were. He was giving them a way back. Maybe you are hiding from God today. He is still calling your name. The full story is on our channel.
+- **On-screen text beats:**
+  - They hid
+  - God came looking
+  - "Where art thou?"
+  - He is calling you
+- **Description:** After the first sin, God came into the garden calling, "Where art thou?" (Genesis 3:9).
+He is still calling today.
+#JesusWorldwide #BibleStories #AdamAndEve
