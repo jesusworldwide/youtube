@@ -1,0 +1,94 @@
+{
+  "series": "Community posts, every 2-3 days, 2 - 30 Jan 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-01-02",
+      "type": "text_poll",
+      "text": "Happy New Year, family! 🎉 New year, new rhythm 🙏 When do you read your Bible most?",
+      "options": ["Early morning", "Lunch break", "Evening", "Just before bed"]
+    },
+    {
+      "date": "2027-01-04",
+      "type": "image",
+      "image": {"verse": "Commit thy works unto the LORD, and thy thoughts shall be established.", "ref": "Proverbs 16:3 (KJV)", "theme": "sunrise", "label": "New Year Promise"},
+      "text": "New work, new school, new plans this week? Commit them to the LORD first 🙌\n\nType \"Committed\" below and we'll pray over your 2027 plans 👇\n\n#JesusWorldwide #NewYear #Prayer"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "quiz",
+      "text": "📖 Epiphany Quiz! What gifts did the wise men bring to the young child Jesus?",
+      "options": ["Gold, frankincense and myrrh", "Gold, silver and bread", "Oil, wine and myrrh", "Lambs and doves"],
+      "answer": 0,
+      "explanation": "They opened their treasures and presented gold, and frankincense, and myrrh, and they worshipped Him (Matthew 2:11). What will you bring Him today? 🎁"
+    },
+    {
+      "date": "2027-01-09",
+      "type": "video",
+      "video_id": "FfW4qgVrpz8",
+      "text": "Saturday worship 🥁 Start the weekend inside His gates with \"Gates of Praise\".\n\nWho are you sharing this with today? Tag them 👇"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "text",
+      "text": "🙏 Prayer wall: January fasting\n\nMany of you are in prayer and fasting this month. \"Draw nigh to God, and he will draw nigh to you.\" (James 4:8, KJV)\n\nLeave your prayer request in the comments, and let's stand with each other this week. If you see a request, reply \"Praying\" 🙏"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "image",
+      "image": {"verse": "God is our refuge and strength, a very present help in trouble.", "ref": "Psalm 46:1 (KJV)", "theme": "night", "label": "Midweek Strength"},
+      "text": "Midweek and running low? He is a VERY present help 💙\n\nShare this with someone who needs strength today.\n\n#JesusWorldwide #DailyBread #Psalms"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "image_poll",
+      "text": "Which word is God speaking over your 2027? Pick one and claim it 🙏",
+      "options": [
+        {"label": "Peace", "image": {"theme": "field", "title": "Peace"}},
+        {"label": "Breakthrough", "image": {"theme": "sunrise", "title": "Breakthrough"}},
+        {"label": "Faith", "image": {"theme": "night", "title": "Faith"}},
+        {"label": "Healing", "image": {"theme": "deep", "title": "Healing"}}
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "type": "quiz",
+      "text": "📖 Sunday Quiz! Who baptised Jesus in the river Jordan?",
+      "options": ["John the Baptist", "Peter", "Elijah", "Andrew"],
+      "answer": 0,
+      "explanation": "Jesus came from Galilee to Jordan unto John, to be baptized of him (Matthew 3:13). Then the Father said: \"This is my beloved Son, in whom I am well pleased.\" 🕊️"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "text_poll",
+      "text": "Help us plan! 🎬 Which Bible hero should our next \"Story in 30 Seconds\" series follow?",
+      "options": ["Moses", "David", "Joseph", "Esther"]
+    },
+    {
+      "date": "2027-01-23",
+      "type": "video",
+      "video_id": "dQC7XfflHmM",
+      "text": "Christ in you, the hope of glory ✨ Turn up \"Mysteries of Praise\" and worship this Saturday.\n\nWhat line of this song speaks to you most? 👇"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "image",
+      "image": {"verse": "I can do all things through Christ which strengtheneth me.", "ref": "Philippians 4:13 (KJV)", "theme": "praise", "label": "Monday Reminder"},
+      "text": "Not by your own strength, family. THROUGH Christ 💪🏾\n\nWhat are you facing this week? Tell us and we'll pray 👇\n\n#JesusWorldwide #MondayMotivation #Faith"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! How many apostles did Jesus choose?",
+      "options": ["Seven", "Ten", "Twelve", "Seventy"],
+      "answer": 2,
+      "explanation": "He called his disciples, and of them he chose twelve, whom also he named apostles (Luke 6:13). Ordinary people, called by Jesus, just like you 🙌"
+    },
+    {
+      "date": "2027-01-30",
+      "type": "text",
+      "text": "January testimony time! 🙌\n\n\"The LORD hath done great things for us; whereof we are glad.\" (Psalm 126:3, KJV)\n\nOne month of 2027 is done. What has God done for you this month? Big or small, testify below 👇 Your story might be someone else's breakthrough."
+    }
+  ]
+}
