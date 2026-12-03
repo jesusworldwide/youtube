@@ -1,0 +1,170 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 30 Oct 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-10-01",
+      "type": "image",
+      "image": {
+        "verse": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart.",
+        "ref": "Psalm 37:4 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to October, family! 🌅 Delight in Him first this month.\n\nType \"My delight\" below 👇\n\n#JesusWorldwide #NewMonth #Psalms",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-02",
+      "type": "video",
+      "video_id": "FfW4qgVrpz8",
+      "text": "Saturday worship 🥁 Start the new month with thanksgiving and \"Gates of Praise\".\n\nWhat are you grateful for this week? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-04",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! How did God first appear to Moses in the wilderness?",
+      "options": [
+        "In a burning bush",
+        "In a rainbow",
+        "In a dream",
+        "In a whirlwind"
+      ],
+      "answer": 0,
+      "explanation": "The angel of the LORD appeared unto him in a flame of fire out of the midst of a bush (Exodus 3:2). God still speaks 🔥",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-06",
+      "type": "image",
+      "image": {
+        "verse": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.",
+        "ref": "Nahum 1:7 (KJV)",
+        "theme": "night",
+        "label": "Midweek Strength"
+      },
+      "text": "Trouble this week? Run to your stronghold 💙 He knows you by name.\n\nShare this with someone going through it.\n\n#JesusWorldwide #DailyBread #Nahum",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-09",
+      "type": "video",
+      "video_id": "GrIfUy1n0UY",
+      "text": "Need peace this weekend? 🕊️ Rest your mind on Him with \"Perfect Peace\".\n\nWhere are you listening from? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-11",
+      "type": "text_poll",
+      "text": "Quick question, family 🙏 When do you pray the most?",
+      "options": [
+        "Morning",
+        "During the day",
+        "At night",
+        "When I'm in trouble 😅"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-13",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Which prophet went up to heaven by a whirlwind?",
+      "options": [
+        "Elijah",
+        "Elisha",
+        "Isaiah",
+        "Jonah"
+      ],
+      "answer": 0,
+      "explanation": "There appeared a chariot of fire, and horses of fire, and Elijah went up by a whirlwind into heaven (2 Kings 2:11). Nothing is impossible with our God 🔥",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-16",
+      "type": "image_poll",
+      "text": "Which Gospel do you love reading most? 📖",
+      "options": [
+        {
+          "label": "Matthew",
+          "image": {
+            "theme": "night",
+            "title": "Matthew",
+            "sub": "Favourite Gospel"
+          }
+        },
+        {
+          "label": "Mark",
+          "image": {
+            "theme": "sunrise",
+            "title": "Mark",
+            "sub": "Favourite Gospel"
+          }
+        },
+        {
+          "label": "Luke",
+          "image": {
+            "theme": "field",
+            "title": "Luke",
+            "sub": "Favourite Gospel"
+          }
+        },
+        {
+          "label": "John",
+          "image": {
+            "theme": "deep",
+            "title": "John",
+            "sub": "Favourite Gospel"
+          }
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-18",
+      "type": "image",
+      "image": {
+        "verse": "No weapon that is formed against thee shall prosper.",
+        "ref": "Isaiah 54:17 (KJV)",
+        "theme": "praise",
+        "label": "Monday Reminder"
+      },
+      "text": "Speak it over your week 💪🏾 No weapon formed against you shall prosper.\n\nType \"It shall not prosper\" below 👇\n\n#JesusWorldwide #MondayMotivation #Isaiah",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-20",
+      "type": "text",
+      "text": "🙏 Prayer wall\n\n\"The effectual fervent prayer of a righteous man availeth much.\" (James 5:16, KJV)\n\nYour prayers matter! Leave a request below, and pray for at least one other person's request today 🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-23",
+      "type": "video",
+      "video_id": "dQC7XfflHmM",
+      "text": "Saturday worship ✨ Turn up \"Mysteries of Praise\" and lift Him high this weekend.\n\nWhat line of this song speaks to you most? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-27",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Who denied knowing Jesus three times before the cock crew?",
+      "options": [
+        "Peter",
+        "Judas",
+        "Thomas",
+        "John"
+      ],
+      "answer": 0,
+      "explanation": "Peter remembered the word of Jesus, \"and he went out, and wept bitterly\" (Matthew 26:75). Jesus restored him, and He restores us too 💛",
+      "status": "ready"
+    },
+    {
+      "date": "2027-10-30",
+      "type": "text",
+      "text": "October testimony time! 🙌\n\n\"Because thy lovingkindness is better than life, my lips shall praise thee.\" (Psalm 63:3, KJV)\n\nWhat has God's lovingkindness looked like for you this month? Testify below 👇",
+      "status": "ready"
+    }
+  ]
+}

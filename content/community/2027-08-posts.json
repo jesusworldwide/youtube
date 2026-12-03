@@ -1,0 +1,170 @@
+{
+  "series": "Community posts, every 2-3 days, 2 - 31 Aug 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-08-02",
+      "type": "image",
+      "image": {
+        "verse": "My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up.",
+        "ref": "Psalm 5:3 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to August, family! 🌅 Let's start this month the right way: in prayer.\n\nType \"Morning prayer\" and share one thing you're praying for this month 👇\n\n#JesusWorldwide #NewMonth #Prayer",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-04",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Which tax collector climbed a sycamore tree to see Jesus?",
+      "options": [
+        "Zacchaeus",
+        "Matthew",
+        "Nicodemus",
+        "Bartimaeus"
+      ],
+      "answer": 0,
+      "explanation": "Jesus said, \"Zacchaeus, make haste, and come down; for to day I must abide at thy house\" (Luke 19:5). Jesus sees you too 🌳",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-07",
+      "type": "video",
+      "video_id": "dQC7XfflHmM",
+      "text": "Saturday worship ✨ \"Christ in you, the hope of glory\" (Colossians 1:27). Turn up \"Mysteries of Praise\".\n\nWhere are you listening from? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-09",
+      "type": "image",
+      "image": {
+        "verse": "The LORD is on my side; I will not fear: what can man do unto me?",
+        "ref": "Psalm 118:6 (KJV)",
+        "theme": "praise",
+        "label": "Monday Reminder"
+      },
+      "text": "New week, no fear 💪🏾 The LORD is on your side.\n\nWhat are you facing this week? Tell us and we'll pray 👇\n\n#JesusWorldwide #MondayMotivation #Faith",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-11",
+      "type": "text_poll",
+      "text": "Help us plan! 🎶 What kind of song should we release next?",
+      "options": [
+        "Upbeat praise",
+        "Slow worship",
+        "Prayer song",
+        "Kids' song"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-14",
+      "type": "video",
+      "video_id": "PTVxWdZDMPE",
+      "text": "Slow Saturday? 🕯️ Spend some quiet time with Jesus with our soaking worship set.\n\nWhat are you bringing to Him in prayer today? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-16",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Who was the first king of Israel?",
+      "options": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Samuel"
+      ],
+      "answer": 0,
+      "explanation": "Samuel took a vial of oil and poured it upon Saul's head (1 Samuel 10:1). But the true King of Israel was always the LORD 👑",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-18",
+      "type": "image",
+      "image": {
+        "verse": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+        "ref": "2 Timothy 1:7 (KJV)",
+        "theme": "night",
+        "label": "Midweek Strength"
+      },
+      "text": "Anxious thoughts don't get the final say 💙 God has given you power, love and a sound mind.\n\nShare this with someone who needs it today.\n\n#JesusWorldwide #DailyBread #Timothy",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-21",
+      "type": "image_poll",
+      "text": "How do you most like to spend time with God? Pick one 🙏",
+      "options": [
+        {
+          "label": "Walking",
+          "image": {
+            "theme": "field",
+            "title": "Walking",
+            "sub": "Time with God"
+          }
+        },
+        {
+          "label": "Journaling",
+          "image": {
+            "theme": "praise",
+            "title": "Journaling",
+            "sub": "Time with God"
+          }
+        },
+        {
+          "label": "Singing",
+          "image": {
+            "theme": "sunrise",
+            "title": "Singing",
+            "sub": "Time with God"
+          }
+        },
+        {
+          "label": "Studying",
+          "image": {
+            "theme": "deep",
+            "title": "Studying",
+            "sub": "Time with God"
+          }
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-23",
+      "type": "text",
+      "text": "🙏 Prayer wall: back to school\n\n\"The fear of the LORD is the beginning of wisdom.\" (Proverbs 9:10, KJV)\n\nMany of you, or your children, are heading back to school soon. Drop names below, and let's pray for wisdom, safety and favour this new term 🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-25",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Who led Israel around Jericho until the walls fell down?",
+      "options": [
+        "Joshua",
+        "Moses",
+        "Caleb",
+        "Gideon"
+      ],
+      "answer": 0,
+      "explanation": "\"By faith the walls of Jericho fell down, after they were compassed about seven days\" (Hebrews 11:30). Keep marching, family 🎺",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-28",
+      "type": "video",
+      "video_id": "L22Qg-HmISQ",
+      "text": "Saturday worship 🙌 \"Faithful is he that calleth you, who also will do it\" (1 Thessalonians 5:24). Turn up \"He Will Do It\".\n\nWhat are you trusting God to do? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-08-31",
+      "type": "text",
+      "text": "August testimony time! 🙌\n\n\"And he hath put a new song in my mouth, even praise unto our God.\" (Psalm 40:3, KJV)\n\nWhat new song has God given you this month? Testify below 👇",
+      "status": "ready"
+    }
+  ]
+}

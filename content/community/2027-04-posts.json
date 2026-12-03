@@ -1,0 +1,168 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 30 Apr 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-04-01",
+      "type": "image",
+      "image": {
+        "verse": "Weeping may endure for a night, but joy cometh in the morning.",
+        "ref": "Psalm 30:5 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to April, family! 🌅 Whatever last month held, joy comes in the morning.\n\nType \"Joy is coming\" and receive it this month 👇\n\n#JesusWorldwide #NewMonth #Psalms",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-03",
+      "type": "video",
+      "video_id": "PTVxWdZDMPE",
+      "text": "Slow Saturday? 🕯️ Put on our soaking worship set and spend some quiet time with Jesus.\n\nWhere are you listening from today? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "text_poll",
+      "text": "Quick question, family 🎶 How do you most like to worship at home?",
+      "options": [
+        "Singing along",
+        "Quiet listening",
+        "Dancing",
+        "Praying with music on"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Who was the first person to see Jesus after He rose from the dead?",
+      "options": [
+        "Mary Magdalene",
+        "Peter",
+        "John",
+        "Thomas"
+      ],
+      "answer": 0,
+      "explanation": "\"Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene\" (Mark 16:9). He knows your name too 💛",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-10",
+      "type": "video",
+      "video_id": "Syt7yO4KMyQ",
+      "text": "Saturday praise! 💃🏾🥁 Turn up \"How Great You Are\" and dance for the King.\n\nIn one word: how great has God been to you this week? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "image",
+      "image": {
+        "verse": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+        "ref": "Psalm 37:5 (KJV)",
+        "theme": "field",
+        "label": "Monday Reminder"
+      },
+      "text": "New week, same faithful God 🙌 Hand Him your plans and trust Him with the outcome.\n\nWhat are you committing to the LORD this week? 👇\n\n#JesusWorldwide #MondayMotivation #Trust",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Which disciple said he would not believe until he saw the print of the nails?",
+      "options": [
+        "Thomas",
+        "Andrew",
+        "Philip",
+        "James"
+      ],
+      "answer": 0,
+      "explanation": "Jesus said to Thomas, \"Be not faithless, but believing\" (John 20:27). Thomas answered, \"My Lord and my God.\" 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-17",
+      "type": "image_poll",
+      "text": "Where do you meet God the most? Pick one 🙏",
+      "options": [
+        {
+          "label": "Prayer",
+          "image": {
+            "theme": "night",
+            "title": "Prayer",
+            "sub": "Where I meet God"
+          }
+        },
+        {
+          "label": "Worship",
+          "image": {
+            "theme": "praise",
+            "title": "Worship",
+            "sub": "Where I meet God"
+          }
+        },
+        {
+          "label": "Creation",
+          "image": {
+            "theme": "field",
+            "title": "Creation",
+            "sub": "Where I meet God"
+          }
+        },
+        {
+          "label": "Fellowship",
+          "image": {
+            "theme": "sunrise",
+            "title": "Fellowship",
+            "sub": "Where I meet God"
+          }
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "text",
+      "text": "🙏 Prayer wall\n\n\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\" (Philippians 4:6, KJV)\n\nWhat is on your heart this week? Leave your request below, and if you see one, reply \"Praying\" 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "image",
+      "image": {
+        "verse": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+        "ref": "Romans 8:28 (KJV)",
+        "theme": "night",
+        "label": "Midweek Strength"
+      },
+      "text": "It may not all look good right now, but He is working it ALL together for good 💙\n\nShare this with someone who needs it today.\n\n#JesusWorldwide #DailyBread #Romans",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-24",
+      "type": "video",
+      "video_id": "FfW4qgVrpz8",
+      "text": "Enter His gates with thanksgiving this Saturday 🙌 \"Gates of Praise\" from Ghana to the nations.\n\nWhat are you thanking God for today? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "text_poll",
+      "text": "Help us plan! 📖 Which book should our next Daily Bread series walk through?",
+      "options": [
+        "Psalms",
+        "Proverbs",
+        "John",
+        "Romans"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "text",
+      "text": "April testimony time! 🙌\n\n\"O taste and see that the LORD is good: blessed is the man that trusteth in him.\" (Psalm 34:8, KJV)\n\nWhat has God done for you this month? Big or small, testify below 👇 Your story could strengthen someone's faith.",
+      "status": "scheduled"
+    }
+  ]
+}

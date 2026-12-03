@@ -1,0 +1,168 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 30 Sep 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-09-01",
+      "type": "image",
+      "image": {
+        "verse": "To every thing there is a season, and a time to every purpose under the heaven.",
+        "ref": "Ecclesiastes 3:1 (KJV)",
+        "theme": "field",
+        "label": "New Month"
+      },
+      "text": "Welcome to September, family! 🍂 New season, same faithful God.\n\nWhat season are you in right now? Tell us below 👇\n\n#JesusWorldwide #NewMonth #NewSeason",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-04",
+      "type": "video",
+      "video_id": "mWVuzroEzZA",
+      "text": "Saturday worship ✨ \"A new heart also will I give you\" (Ezekiel 36:26). Turn up \"New Heart, Gentle Spirit\".\n\nWhere are you listening from? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-06",
+      "type": "image",
+      "image": {
+        "verse": "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.",
+        "ref": "Psalm 32:8 (KJV)",
+        "theme": "sunrise",
+        "label": "Monday Reminder"
+      },
+      "text": "New term, new job, new start? He promises to guide you 🙌\n\nType \"Guide me, Lord\" below 👇\n\n#JesusWorldwide #MondayMotivation #BackToSchool",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-08",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Who interpreted Pharaoh's dreams?",
+      "options": [
+        "Joseph",
+        "Daniel",
+        "Moses",
+        "Benjamin"
+      ],
+      "answer": 0,
+      "explanation": "Joseph said, \"It is not in me: God shall give Pharaoh an answer of peace\" (Genesis 41:16). He gave God the credit 🙌",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-11",
+      "type": "video",
+      "video_id": "iURvQI_Cw_4",
+      "text": "Saturday rest 🕊️ \"Come unto me, all ye that labour and are heavy laden, and I will give you rest\" (Matthew 11:28). Slow down with \"Rest in You\".\n\nWho needs this today? Tag them 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-13",
+      "type": "text_poll",
+      "text": "Back-to-routine question 📖 What helps you keep up your daily Bible reading?",
+      "options": [
+        "A Bible app",
+        "A printed plan",
+        "Daily Bread Shorts",
+        "A church group"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-15",
+      "type": "image",
+      "image": {
+        "verse": "The LORD is my strength and my shield; my heart trusted in him, and I am helped.",
+        "ref": "Psalm 28:7 (KJV)",
+        "theme": "deep",
+        "label": "Midweek Strength"
+      },
+      "text": "Midweek and tired? He is your strength AND your shield 💙\n\nDrop a 🛡️ if you're trusting Him today.\n\n#JesusWorldwide #DailyBread #Psalms",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-18",
+      "type": "image_poll",
+      "text": "Which promise are you holding on to this season? 🙏",
+      "options": [
+        {
+          "label": "Strength",
+          "image": {
+            "theme": "sunrise",
+            "title": "Strength",
+            "sub": "Promise I'm holding"
+          }
+        },
+        {
+          "label": "Provision",
+          "image": {
+            "theme": "field",
+            "title": "Provision",
+            "sub": "Promise I'm holding"
+          }
+        },
+        {
+          "label": "Guidance",
+          "image": {
+            "theme": "night",
+            "title": "Guidance",
+            "sub": "Promise I'm holding"
+          }
+        },
+        {
+          "label": "Rest",
+          "image": {
+            "theme": "praise",
+            "title": "Rest",
+            "sub": "Promise I'm holding"
+          }
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-20",
+      "type": "text",
+      "text": "🙏 Prayer wall\n\n\"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.\" (Matthew 7:7, KJV)\n\nWhat are you asking God for? Leave it below, and if you see a request, reply \"Praying\" 🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-22",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Which queen said \"if I perish, I perish\"?",
+      "options": [
+        "Esther",
+        "Vashti",
+        "The queen of Sheba",
+        "Jezebel"
+      ],
+      "answer": 0,
+      "explanation": "Esther went in unto the king to plead for her people (Esther 4:16). Who knows whether you are here for such a time as this? 👑",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-25",
+      "type": "video",
+      "video_id": "Syt7yO4KMyQ",
+      "text": "Harvest season praise 🌾 Turn up \"How Great You Are\" and thank Him for His goodness this year.\n\nIn one word: how has God been good to you? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-27",
+      "type": "image",
+      "image": {
+        "verse": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
+        "ref": "Galatians 6:9 (KJV)",
+        "theme": "field",
+        "label": "Harvest Season"
+      },
+      "text": "Don't give up, family 🌾 Your due season is coming.\n\nType \"I will not faint\" below 👇\n\n#JesusWorldwide #MondayMotivation #Harvest",
+      "status": "ready"
+    },
+    {
+      "date": "2027-09-30",
+      "type": "text",
+      "text": "September testimony time! 🙌\n\n\"What shall I render unto the LORD for all his benefits toward me?\" (Psalm 116:12, KJV)\n\nThree quarters of 2027 are done. What has God done for you this month? Testify below 👇",
+      "status": "ready"
+    }
+  ]
+}

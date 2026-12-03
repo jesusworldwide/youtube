@@ -1,0 +1,170 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 31 Jul 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-07-01",
+      "type": "image",
+      "image": {
+        "verse": "Thou crownest the year with thy goodness; and thy paths drop fatness.",
+        "ref": "Psalm 65:11 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to July, family! 🌅 The second half of 2027 starts today, and He crowns the year with His goodness.\n\nType \"Crowned with goodness\" below 👇\n\n#JesusWorldwide #NewMonth #Psalms",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-03",
+      "type": "video",
+      "video_id": "Syt7yO4KMyQ",
+      "text": "Saturday praise! 🥁 Start the second half of the year declaring how great He is with \"How Great You Are\".\n\nWhat is one great thing God did for you in the first half of 2027? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-05",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Who was thrown into the lions' den for praying to God?",
+      "options": [
+        "Daniel",
+        "Joseph",
+        "Jeremiah",
+        "Elijah"
+      ],
+      "answer": 0,
+      "explanation": "Daniel said, \"My God hath sent his angel, and hath shut the lions' mouths\" (Daniel 6:22). Keep praying, family 🦁🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-07",
+      "type": "image",
+      "image": {
+        "verse": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+        "ref": "Isaiah 26:3 (KJV)",
+        "theme": "night",
+        "label": "Midweek Strength"
+      },
+      "text": "Mind racing this week? Fix it on Him 💙 He keeps you in perfect peace.\n\nShare this with someone who needs peace today.\n\n#JesusWorldwide #DailyBread #Isaiah",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-10",
+      "type": "video",
+      "video_id": "GrIfUy1n0UY",
+      "text": "Saturday rest 🕊️ Let your mind rest on Him with \"Perfect Peace\".\n\nWho are you sharing this with today? Tag them 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-12",
+      "type": "text_poll",
+      "text": "Summer check-in ☀️ Where do you read your Bible most these days?",
+      "options": [
+        "At home",
+        "On holiday",
+        "On my commute",
+        "At church"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-14",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Who said \"whither thou goest, I will go\"?",
+      "options": [
+        "Ruth",
+        "Naomi",
+        "Esther",
+        "Deborah"
+      ],
+      "answer": 0,
+      "explanation": "Ruth said to Naomi, \"thy people shall be my people, and thy God my God\" (Ruth 1:16). Loyal love 💛",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-17",
+      "type": "image_poll",
+      "text": "Which Bible hero would you love to sit down and talk with? 🙌",
+      "options": [
+        {
+          "label": "Moses",
+          "image": {
+            "theme": "field",
+            "title": "Moses",
+            "sub": "Bible heroes"
+          }
+        },
+        {
+          "label": "Esther",
+          "image": {
+            "theme": "praise",
+            "title": "Esther",
+            "sub": "Bible heroes"
+          }
+        },
+        {
+          "label": "Paul",
+          "image": {
+            "theme": "night",
+            "title": "Paul",
+            "sub": "Bible heroes"
+          }
+        },
+        {
+          "label": "Mary",
+          "image": {
+            "theme": "sunrise",
+            "title": "Mary",
+            "sub": "Bible heroes"
+          }
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-19",
+      "type": "text",
+      "text": "🙏 Prayer wall\n\n\"Be still, and know that I am God.\" (Psalm 46:10, KJV)\n\nWhat do you need God to handle for you this week? Leave your request below, and if you see one, reply \"Praying\" 🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-21",
+      "type": "image",
+      "image": {
+        "verse": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.",
+        "ref": "Psalm 91:1 (KJV)",
+        "theme": "deep",
+        "label": "Midweek Strength"
+      },
+      "text": "Under His shadow is the safest place to be 🙌\n\nType \"I abide\" if you're resting in Him today 👇\n\n#JesusWorldwide #DailyBread #Psalms",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-24",
+      "type": "video",
+      "video_id": "FfW4qgVrpz8",
+      "text": "Saturday worship 🥁 \"Enter into his gates with thanksgiving\" (Psalm 100:4). Turn up \"Gates of Praise\".\n\nWhat are you thanking God for this week? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-28",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! What did Jesus turn the water into at the wedding in Cana?",
+      "options": [
+        "Wine",
+        "Oil",
+        "Milk",
+        "Honey"
+      ],
+      "answer": 0,
+      "explanation": "\"This beginning of miracles did Jesus in Cana of Galilee\" (John 2:11). He saved the best for last 🍷",
+      "status": "ready"
+    },
+    {
+      "date": "2027-07-31",
+      "type": "text",
+      "text": "July testimony time! 🙌\n\n\"Let the redeemed of the LORD say so.\" (Psalm 107:2, KJV)\n\nWhat has God done for you this month? Say so below 👇 Your testimony could be someone's hope today.",
+      "status": "ready"
+    }
+  ]
+}

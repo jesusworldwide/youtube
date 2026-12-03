@@ -1,0 +1,168 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 31 Dec 2027",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-12-01",
+      "type": "image",
+      "image": {
+        "verse": "Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+        "ref": "Isaiah 7:14 (KJV)",
+        "theme": "night",
+        "label": "Christmas Month"
+      },
+      "text": "Welcome to December, family! 🎄 The month we celebrate Immanuel, God with us.\n\nType \"Immanuel\" below 👇\n\n#JesusWorldwide #NewMonth #Christmas",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-04",
+      "type": "video",
+      "video_id": "GrIfUy1n0UY",
+      "text": "Advent Saturday 🕯️ The Prince of Peace is coming. Rest in Him with \"Perfect Peace\".\n\nWhere are you listening from? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-06",
+      "type": "quiz",
+      "text": "📖 Christmas Quiz! Which angel told Mary she would have a son?",
+      "options": [
+        "Gabriel",
+        "Michael",
+        "Raphael",
+        "The angel was not named"
+      ],
+      "answer": 0,
+      "explanation": "\"The angel Gabriel was sent from God unto a city of Galilee, named Nazareth\" (Luke 1:26). With God nothing shall be impossible ✨",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-08",
+      "type": "text_poll",
+      "text": "Christmas question 🎄 What's your favourite part of the Christmas story?",
+      "options": [
+        "The angels",
+        "The shepherds",
+        "The wise men",
+        "The manger"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-11",
+      "type": "video",
+      "video_id": "Syt7yO4KMyQ",
+      "text": "Saturday praise! 🥁 Celebrate the coming King with \"How Great You Are\" this Advent.\n\nWho are you sharing this with? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-13",
+      "type": "image",
+      "image": {
+        "verse": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+        "ref": "John 3:16 (KJV)",
+        "theme": "praise",
+        "label": "Advent"
+      },
+      "text": "This is why Christmas matters ❤️ God so loved the world.\n\nShare this with someone who needs to know they are loved.\n\n#JesusWorldwide #Advent #Christmas",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-15",
+      "type": "image_poll",
+      "text": "How does your family celebrate Christmas? 🎄",
+      "options": [
+        {
+          "label": "Church",
+          "image": {
+            "theme": "night",
+            "title": "Church",
+            "sub": "Christmas"
+          }
+        },
+        {
+          "label": "Carols",
+          "image": {
+            "theme": "praise",
+            "title": "Carols",
+            "sub": "Christmas"
+          }
+        },
+        {
+          "label": "Feasting",
+          "image": {
+            "theme": "sunrise",
+            "title": "Feasting",
+            "sub": "Christmas"
+          }
+        },
+        {
+          "label": "Giving",
+          "image": {
+            "theme": "field",
+            "title": "Giving",
+            "sub": "Christmas"
+          }
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-18",
+      "type": "video",
+      "video_id": "FfW4qgVrpz8",
+      "text": "Saturday worship 🥁 One week to Christmas! Enter His gates with thanksgiving and \"Gates of Praise\".\n\nWhat are you thanking God for this year? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-20",
+      "type": "quiz",
+      "text": "📖 Christmas Quiz! Where was baby Jesus laid after He was born?",
+      "options": [
+        "In a manger",
+        "In a cradle",
+        "In a basket",
+        "In a bed"
+      ],
+      "answer": 0,
+      "explanation": "She \"wrapped him in swaddling clothes, and laid him in a manger\" (Luke 2:7). The King came humbly 🌟",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-22",
+      "type": "text",
+      "text": "🙏 Christmas prayer wall\n\n\"Glory to God in the highest, and on earth peace, good will toward men.\" (Luke 2:14, KJV)\n\nChristmas can be hard for many. If you're grieving, lonely or struggling this season, leave a request below. Let's carry each other in prayer 🙏",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-25",
+      "type": "image",
+      "image": {
+        "verse": "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.",
+        "ref": "Matthew 1:21 (KJV)",
+        "theme": "praise",
+        "label": "Merry Christmas"
+      },
+      "text": "Merry Christmas, Jesus Worldwide family! 🎄✨ Today we celebrate the Saviour of the world.\n\nType \"Merry Christmas\" and tell us where you're celebrating from 🌍👇\n\n#JesusWorldwide #MerryChristmas #Christmas",
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-27",
+      "type": "text_poll",
+      "text": "Looking ahead 🙏 What do you want more of in 2028?",
+      "options": [
+        "Prayer",
+        "Worship",
+        "Bible reading",
+        "Fellowship"
+      ],
+      "status": "ready"
+    },
+    {
+      "date": "2027-12-31",
+      "type": "text",
+      "text": "🎉 Last day of 2027!\n\n\"Great is thy faithfulness.\" (Lamentations 3:23, KJV)\n\nThank you for walking with Jesus Worldwide this year. What is your biggest testimony of 2027? Share it below, and let's cross into 2028 together 🙏",
+      "status": "ready"
+    }
+  ]
+}

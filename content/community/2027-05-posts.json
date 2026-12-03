@@ -1,0 +1,167 @@
+{
+  "series": "Community posts, every 2-3 days, 1 - 31 May 2027 (Ascension 6, Mother's Day 9, Pentecost 16)",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-05-01",
+      "type": "video",
+      "video_id": "dQC7XfflHmM",
+      "text": "Happy new month, family! ✨ Start May in His presence with \"Mysteries of Praise\".\n\nWhat is one thing you're believing God for this month? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "image",
+      "image": {
+        "verse": "Bless the LORD, O my soul, and forget not all his benefits.",
+        "ref": "Psalm 103:2 (KJV)",
+        "theme": "sunrise",
+        "label": "Monday Reminder"
+      },
+      "text": "Before the week gets busy, remember all He has done 🙌\n\nName one benefit of God you're thankful for today 👇\n\n#JesusWorldwide #MondayMotivation #Thankful",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-06",
+      "type": "image",
+      "image": {
+        "verse": "This same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.",
+        "ref": "Acts 1:11 (KJV)",
+        "theme": "night",
+        "label": "Ascension Day"
+      },
+      "text": "Ascension Day ☁️ Jesus is risen, ascended and coming again!\n\nType \"Come, Lord Jesus\" below 👇\n\n#JesusWorldwide #AscensionDay #Hope",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-09",
+      "type": "image",
+      "image": {
+        "verse": "Her children arise up, and call her blessed.",
+        "ref": "Proverbs 31:28 (KJV)",
+        "theme": "praise",
+        "label": "Mother's Day"
+      },
+      "text": "Happy Mother's Day to every mother, grandmother and mother-figure 💐 We honour you today.\n\nTag a woman who has prayed you through 👇\n\n#JesusWorldwide #MothersDay",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "quiz",
+      "text": "📖 Mother's Week Quiz! Who prayed for a son at Shiloh and named him Samuel?",
+      "options": [
+        "Hannah",
+        "Ruth",
+        "Sarah",
+        "Rachel"
+      ],
+      "answer": 0,
+      "explanation": "Hannah called his name Samuel, \"Because I have asked him of the LORD\" (1 Samuel 1:20). God hears a mother's prayers 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-15",
+      "type": "quiz",
+      "text": "📖 Pentecost Quiz! What appeared on the disciples on the day of Pentecost?",
+      "options": [
+        "Cloven tongues like as of fire",
+        "A white dove",
+        "A rainbow",
+        "A bright cloud"
+      ],
+      "answer": 0,
+      "explanation": "\"There appeared unto them cloven tongues like as of fire, and it sat upon each of them\" (Acts 2:3). Tomorrow is Pentecost Sunday 🔥",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-16",
+      "type": "text",
+      "text": "🔥 Happy Pentecost Sunday!\n\n\"And they were all filled with the Holy Ghost.\" (Acts 2:4, KJV)\n\nThe same Spirit is with us today: our Comforter, Helper and Guide. How has the Holy Spirit helped you lately? Share below 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "text_poll",
+      "text": "Help us plan! 🎬 What would you like more of on the channel?",
+      "options": [
+        "Lyric videos",
+        "Daily Bread Shorts",
+        "Bible stories",
+        "Long worship sets"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "video",
+      "video_id": "GrIfUy1n0UY",
+      "text": "Need some peace this weekend? 🕊️ Rest your mind on Him with \"Perfect Peace\".\n\nWho needs this song today? Tag them 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "image",
+      "image": {
+        "verse": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance.",
+        "ref": "Galatians 5:22-23 (KJV)",
+        "theme": "field",
+        "label": "Fruit of the Spirit"
+      },
+      "text": "Pentecost isn't just a day, it's a harvest 🍇 Let the Spirit grow His fruit in you this week.\n\nWhich fruit is God growing in you right now? 👇\n\n#JesusWorldwide #HolySpirit #Galatians",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "image_poll",
+      "text": "Which fruit of the Spirit do you need most this week? 🍇",
+      "options": [
+        {
+          "label": "Love",
+          "image": {
+            "theme": "praise",
+            "title": "Love",
+            "sub": "Fruit of the Spirit"
+          }
+        },
+        {
+          "label": "Joy",
+          "image": {
+            "theme": "sunrise",
+            "title": "Joy",
+            "sub": "Fruit of the Spirit"
+          }
+        },
+        {
+          "label": "Peace",
+          "image": {
+            "theme": "night",
+            "title": "Peace",
+            "sub": "Fruit of the Spirit"
+          }
+        },
+        {
+          "label": "Patience",
+          "image": {
+            "theme": "field",
+            "title": "Patience",
+            "sub": "Fruit of the Spirit"
+          }
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "text",
+      "text": "🙏 Prayer wall: exams and big decisions\n\n\"Trust in the LORD with all thine heart; and lean not unto thine own understanding.\" (Proverbs 3:5, KJV)\n\nMany of you are in exams or facing big decisions. Drop your name or request below, and let's cover each other in prayer 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "text",
+      "text": "May testimony time! 🙌\n\n\"I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works.\" (Psalm 9:1, KJV)\n\nWhat marvellous thing has God done for you this month? Testify below 👇",
+      "status": "scheduled"
+    }
+  ]
+}

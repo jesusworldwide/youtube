@@ -1,0 +1,175 @@
+{
+  "series": "Community posts, every 2-3 days, 2 - 30 Jun 2027 (Father's Day 20)",
+  "time_utc": "12:00",
+  "notes": "Scheduled in YouTube Studio > Create > Create post (the API cannot create posts). Images are rendered by studio/render_cards.py into production/community/. KJV scripture only. Never #nsppd or #elroi. YouTube limits: text polls max 4 options; new channels hit a daily post limit (~6/day) until 'advanced features' verification.",
+  "posts": [
+    {
+      "date": "2027-06-02",
+      "type": "image",
+      "image": {
+        "verse": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee.",
+        "ref": "Numbers 6:24-25 (KJV)",
+        "theme": "sunrise",
+        "label": "New Month"
+      },
+      "text": "Welcome to June, family! 🌅 We speak this blessing over you as we enter the middle of the year.\n\nType \"Amen\" to receive it 👇\n\n#JesusWorldwide #NewMonth #Blessing",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-05",
+      "type": "video",
+      "video_id": "L22Qg-HmISQ",
+      "text": "Halfway through the year and still trusting 🙌 Saturday worship with \"He Will Do It\".\n\nWhat has God already done in 2027 that you're thankful for? 👇",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-07",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Who built the ark?",
+      "options": [
+        "Noah",
+        "Moses",
+        "Abraham",
+        "Jonah"
+      ],
+      "answer": 0,
+      "explanation": "\"Thus did Noah; according to all that God commanded him, so did he\" (Genesis 6:22). Obedience before the rain 🌧️🚢",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "image",
+      "image": {
+        "verse": "The LORD is my light and my salvation; whom shall I fear?",
+        "ref": "Psalm 27:1 (KJV)",
+        "theme": "night",
+        "label": "Midweek Strength"
+      },
+      "text": "Fear has no hold on you today 💙 The LORD is your light.\n\nShare this with someone who's facing something scary this week.\n\n#JesusWorldwide #DailyBread #Psalms",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-12",
+      "type": "text_poll",
+      "text": "We're halfway through 2027! 🎉 How is your word for the year going?",
+      "options": [
+        "Growing strong",
+        "Slowly but surely",
+        "Need a restart",
+        "Forgot it 😅"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "quiz",
+      "text": "📖 Bible Quiz! Which young shepherd defeated Goliath with a sling and a stone?",
+      "options": [
+        "David",
+        "Samuel",
+        "Saul",
+        "Jonathan"
+      ],
+      "answer": 0,
+      "explanation": "\"So David prevailed over the Philistine with a sling and with a stone\" (1 Samuel 17:50). Your giant is not bigger than your God 💪🏾",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "image_poll",
+      "text": "Which name of God speaks to you this week? 🙏",
+      "options": [
+        {
+          "label": "Provider",
+          "image": {
+            "theme": "sunrise",
+            "title": "Provider",
+            "sub": "Names of God"
+          }
+        },
+        {
+          "label": "Healer",
+          "image": {
+            "theme": "deep",
+            "title": "Healer",
+            "sub": "Names of God"
+          }
+        },
+        {
+          "label": "Shepherd",
+          "image": {
+            "theme": "field",
+            "title": "Shepherd",
+            "sub": "Names of God"
+          }
+        },
+        {
+          "label": "Almighty",
+          "image": {
+            "theme": "night",
+            "title": "Almighty",
+            "sub": "Names of God"
+          }
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-19",
+      "type": "video",
+      "video_id": "iURvQI_Cw_4",
+      "text": "Saturday worship 🕊️ \"Come unto me, all ye that labour and are heavy laden, and I will give you rest\" (Matthew 11:28). Slow down with \"Rest in You\".\n\nWhere are you listening from? 👇",
+      "status": "ready"
+    },
+    {
+      "date": "2027-06-20",
+      "type": "image",
+      "image": {
+        "verse": "Like as a father pitieth his children, so the LORD pitieth them that fear him.",
+        "ref": "Psalm 103:13 (KJV)",
+        "theme": "praise",
+        "label": "Father's Day"
+      },
+      "text": "Happy Father's Day to every father, grandfather and father-figure 💙 And thank You, Father God, for Your love.\n\nTag a man who has shown you God's love 👇\n\n#JesusWorldwide #FathersDay",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "quiz",
+      "text": "📖 Midweek Quiz! Which disciple walked on the water to go to Jesus?",
+      "options": [
+        "Peter",
+        "John",
+        "Thomas",
+        "Matthew"
+      ],
+      "answer": 0,
+      "explanation": "\"Peter... walked on the water, to go to Jesus\" (Matthew 14:29). When he began to sink, Jesus caught him. He will catch you too 🌊",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-26",
+      "type": "text",
+      "text": "🙏 Prayer wall\n\n\"Cast thy burden upon the LORD, and he shall sustain thee.\" (Psalm 55:22, KJV)\n\nWhat burden are you carrying into the second half of the year? Leave it here and let's pray. If you see a request, reply \"Praying\" 🙏",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "image",
+      "image": {
+        "verse": "Jesus Christ the same yesterday, and to day, and for ever.",
+        "ref": "Hebrews 13:8 (KJV)",
+        "theme": "field",
+        "label": "Monday Reminder"
+      },
+      "text": "Things change. He doesn't 🙌 The same Jesus who helped you before is with you this week.\n\nType \"Same God\" below 👇\n\n#JesusWorldwide #MondayMotivation #Faith",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "text",
+      "text": "Half-year testimony time! 🙌\n\n\"Hitherto hath the LORD helped us.\" (1 Samuel 7:12, KJV)\n\nSix months of 2027 are done. What has God done for you so far this year? Testify below 👇 Let's raise our Ebenezer together.",
+      "status": "scheduled"
+    }
+  ]
+}
