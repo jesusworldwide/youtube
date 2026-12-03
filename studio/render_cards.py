@@ -32,7 +32,7 @@ def card(img: dict) -> str:
         body = (f'<div class="label">{e(img.get("label") or img.get("title", ""))}</div>'
                 f'<div class="quote" style="font-size:{size}px">“{e(v)}”</div><div class="ref">{e(img["ref"])}</div>')
     else:
-        body = f'<div class="title">{e(img["title"])}</div><div class="sub">Daily Bread look</div>'
+        body = f'<div class="title">{e(img["title"])}</div><div class="sub">{e(img.get("sub", "Daily Bread look"))}</div>'
     return (f'<section class="c" style="background:{th["bg"]};color:{th["ink"]}">{rings}'
             f'<div class="inner">{body}</div>'
             f'<div class="brand"><div class="logo">{LOGO}</div><span>Jesus Worldwide</span></div></section>'
