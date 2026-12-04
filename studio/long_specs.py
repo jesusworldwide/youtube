@@ -665,11 +665,9 @@ def write_calendar(items) -> None:
             month = d.strftime("%B")
             out += ["", f"## {month} 2027", "", "| Date | Time | Type | Series | Title | Script |", "|---|---|---|---|---|---|"]
         out.append(f"| {d:%a} {d.day} {d:%b} | {d:%H:%M} | {kind} | {what} | {name} | {src} |")
-    out += ["", "## Waiting on the owner", "",
-            "- **New songs** (`content/music/NEW-SONGS-Q1-2027.md`): *Born for the Nations*, *You Crowned My Year*, *Meda Wo Ase* and",
-            "  *Here I Lay It Down* have lyrics and style prompts but no audio yet. When the audio arrives in `songs /Unreleased/`,",
-            "  add them to `RELEASES` in `studio/music_specs.py` on a free Friday 19:00 slot (suggested: Meda Wo Ase 22 Jan, Here I Lay",
-            "  It Down 5 Mar, Born for the Nations 10 Dec, You Crowned My Year 17 Dec) and to `SONG`/`SONG_CLIPS` here for clips.",
+    out += ["", "## Notes", "",
+            "- **Songs:** every video uses only the seven songs in `songs /Unreleased/`. No Twi songs. If a new song's audio",
+            "  is added there, add it to `SONG` here (and `RELEASES` in `studio/music_specs.py` for its own release).",
             "- **Altered content:** the setting isn't offered in this channel's Studio, so skip it. Every description already says the narration and visuals are made with AI.", ""]
     (CONTENT / "CALENDAR-2027.md").write_text("\n".join(out))
     print(f"wrote content/CALENDAR-2027.md ({len(rows)} items)")

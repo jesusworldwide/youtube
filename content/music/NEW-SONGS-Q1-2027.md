@@ -1,5 +1,7 @@
 # Jesus Worldwide: New Songs, Dec 2026 to Mar 2027
 
+> **Status (4 Dec 2026): not in production.** The channel's audio is the seven songs already in `songs /Unreleased/`, and there will be no Twi songs, so *Meda Wo Ase* is dropped. Nothing is scheduled from this file; it stays as a draft.
+
 Four new original songs for the season, written for production with Suno (lyrics + style prompt), then video.
 Brand palette for every video: **red, orange, yellow, green, teal and blue on white.**
 
