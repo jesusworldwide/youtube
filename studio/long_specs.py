@@ -39,7 +39,10 @@ SONG = {  # released songs we hold the audio for (file, YouTube id, look)
     "He Will Do It": ("He Will Do It.wav", "L22Qg-HmISQ", "sunrise"),
     "New Heart, Gentle Spirit": ("New Heart, Gentle Spirit.wav", "mWVuzroEzZA", "praise"),
     "Mysteries of Praise": ("Mysteries of Praise.wav", "dQC7XfflHmM", "deep"),
+    "Gates of Praise": ("Gates of Praise.wav", "FfW4qgVrpz8", "sunrise"),     # from "Gates of Praise (Original).m4a"
+    "How Great You Are": ("How Great You Are.wav", "Syt7yO4KMyQ", "praise"),
 }
+ROTATION = list(SONG)[:5]  # fallback music for scripts that name no song we hold; fixed so adding songs doesn't reshuffle it
 
 
 def song_file(name: str) -> str:
@@ -416,7 +419,7 @@ def narrated_spec(src: Path, kind: str, kicker: str, date: str, hhmm: str, playl
     if kind == "teaching":  # music only at the very start and end, never under speech
         d["segments"] = [{"title": d["segments"][0]["title"], "music": "intro", "seconds": 8}] + d["segments"] + \
                         [{"title": "Subscribe", "music": "outro", "seconds": 18}]
-    music = songs_in(d["music_line"]) or [song_file(list(SONG)[offset % len(SONG)])]
+    music = songs_in(d["music_line"]) or [song_file(ROTATION[offset % len(ROTATION)])]
     used = next(n for n in SONG if song_file(n) == music[0])
     desc = re.sub(r"(?m)^🎧.*\n?", "", d["description"])            # no podcast feed exists yet
     desc = re.sub(r"(?m)^.*\[link\].*\n?", "", desc)
@@ -618,7 +621,7 @@ def main() -> None:
             if old.get("youtube_id"):
                 continue
             if old.get("source_hash") == spec.get("source_hash") and old["youtube"]["publish_at"] == spec["youtube"]["publish_at"] \
-                    and (d / "video.mp4").exists():
+                    and old.get("music") == spec.get("music") and (d / "video.mp4").exists():
                 continue  # unchanged and already rendered: keep its filled-in chapters
             (d / "video.mp4").unlink(missing_ok=True)
         d.mkdir(parents=True, exist_ok=True)
@@ -667,8 +670,6 @@ def write_calendar(items) -> None:
             "  *Here I Lay It Down* have lyrics and style prompts but no audio yet. When the audio arrives in `songs /Unreleased/`,",
             "  add them to `RELEASES` in `studio/music_specs.py` on a free Friday 19:00 slot (suggested: Meda Wo Ase 22 Jan, Here I Lay",
             "  It Down 5 Mar, Born for the Nations 10 Dec, You Crowned My Year 17 Dec) and to `SONG`/`SONG_CLIPS` here for clips.",
-            "- **Gates of Praise** and **How Great You Are** are on the channel, but their audio files aren't in `songs /`, so",
-            "  long videos that name them as their song use another of our songs instead. Add the WAVs to use them.",
             "- **Altered content:** the setting isn't offered in this channel's Studio, so skip it. Every description already says the narration and visuals are made with AI.", ""]
     (CONTENT / "CALENDAR-2027.md").write_text("\n".join(out))
     print(f"wrote content/CALENDAR-2027.md ({len(rows)} items)")

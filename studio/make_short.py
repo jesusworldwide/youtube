@@ -43,7 +43,8 @@ BED_LUFS = -31      # music bed loudness before ducking; the voice sits at -16 (
 
 
 def song_pool() -> list[Path]:
-    return sorted(p for p in SONGS_DIR.rglob("*") if p.suffix.lower() in (".wav", ".mp3", ".m4a"))
+    # one master file per song; the owner's other copies (m4a downloads, alternate versions) stay out of the pool
+    return sorted((SONGS_DIR / "Unreleased").glob("*.wav"))
 
 
 def wav_seconds(p: Path) -> float:
