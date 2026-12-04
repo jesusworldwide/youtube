@@ -228,4 +228,4 @@ Totals beyond Daily Bread: 63 long videos and 79 Shorts.
   It Down 5 Mar, Born for the Nations 10 Dec, You Crowned My Year 17 Dec) and to `SONG`/`SONG_CLIPS` here for clips.
 - **Gates of Praise** and **How Great You Are** are on the channel, but their audio files aren't in `songs /`, so
   long videos that name them as their song use another of our songs instead. Add the WAVs to use them.
-- **Altered content** must still be ticked in YouTube Studio for each upload (the API can't save it).
+- **Altered content:** the setting isn't offered in this channel's Studio, so skip it. Every description already says the narration and visuals are made with AI.

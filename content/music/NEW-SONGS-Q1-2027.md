@@ -576,7 +576,7 @@ For every song:
 1. **Lyric video first.** Publish the lyric video at the start of the release window.
 2. **Official video 2–3 weeks later.** Use the lyric video's response to promote the official video, and link the two to each other (end screens, pinned comment).
 3. **Lyrics in the description.** Paste the full lyrics into every video description (and the Twi with its English translation for "Meda Wo Ase").
-4. **Tick "Altered content" in YouTube Studio.** The songs are produced with AI (Suno), so declare altered/synthetic content on upload.
+4. **Say the songs are made with AI in the description.** The "Altered content" setting isn't offered in this channel's Studio, so the description line is the disclosure.
 5. **Check Suno commercial rights.** Before monetising, or distributing to Spotify, Audiomack and Boomplay, confirm the Suno plan used to generate each song allows commercial use (songs made on a free plan may not).
 6. **Register with a distributor.** Register each song with a music distributor so it reaches the streaming platforms and royalties are collected.
 7. **Native-speaker check (Song 3).** A fluent Twi speaker must approve every Twi line before recording and again after hearing the generated vocal.

@@ -72,6 +72,6 @@ The queue renders at most 15 videos ahead of what's uploaded and for at most 90 
 | Quota | Max 5 uploads/day (1,600 units each of 10,000) | Leaves room for metadata edits |
 
 ## Known limits
-- **Altered content (AI) disclosure** can't be saved through the API. Tick it in Studio for each upload (Content → select → Edit → Altered content → Yes).
+- **Altered content (AI) disclosure** can't be saved through the API, and the setting isn't offered in this channel's Studio, so it is skipped. Descriptions carry an AI disclosure line instead.
 - The Microsoft neural voice is reached through the `edge-tts` library, which uses Microsoft Edge's read-aloud service. For a monetized channel, switching to an official **Azure Speech** key (free tier: 500,000 characters/month, the same voices) is the licensed route. Ask Claude to swap it once you have a key.
 - Renders take about 3 minutes per Short on this 2015 MacBook.
