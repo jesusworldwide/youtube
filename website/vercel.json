@@ -4,6 +4,15 @@
   "outputDirectory": ".",
   "cleanUrls": false,
   "rewrites": [
+    { "source": "/library", "destination": "/library.html" },
+    { "source": "/library/catalog.json", "destination": "/library/catalog.json" },
+    { "source": "/library/:slug", "destination": "/library.html" },
+    { "source": "/download/:slug", "destination": "/download.html" },
+    { "source": "/download/:slug/:format", "destination": "/download.html" },
+    { "source": "/donate", "destination": "/donate.html" },
+    { "source": "/give", "destination": "/donate.html" },
+    { "source": "/campaigns", "destination": "/campaigns.html" },
+    { "source": "/campaigns/:slug", "destination": "/campaigns.html" },
     { "source": "/public/privacypolicy", "destination": "/public/privacypolicy.html" },
     { "source": "/public/terms", "destination": "/public/terms.html" }
   ]

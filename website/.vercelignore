@@ -1,3 +1,5 @@
 .env*
 .vercel
 .gitignore
+dev_server.py
+LINKS.md

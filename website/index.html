@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jesus Worldwide</title>
 <meta name="description" content="Jesus Worldwide is a faith-driven Afro gospel music ministry from Ghana, proclaiming the Good News of Jesus Christ through music.">
+<link rel="canonical" href="https://jesusisworldwide.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jesus Worldwide">
 <meta property="og:title" content="Jesus Worldwide">
 <meta property="og:description" content="Spreading the Gospel through music: Afro gospel from Ghana to the world.">
 <meta property="og:image" content="https://jesusisworldwide.vercel.app/assets/og-image.png">
@@ -18,22 +21,26 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
+<script src="/js/config.js" defer></script>
+<script src="/js/site.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar"></div>
 <header>
   <a class="brand" href="/" aria-label="Jesus Worldwide home">
     <img src="/assets/logo.svg" alt="" width="44" height="44">
     <span>Jesus Worldwide</span>
   </a>
-  <nav>
+  <nav aria-label="Main">
+    <a href="/library">Library</a>
+    <a href="/campaigns">Campaigns</a>
+    <a href="/donate" class="nav-give">Give</a>
     <a href="https://www.youtube.com/@JesusIsWorldwide">YouTube</a>
-    <a href="/public/privacypolicy">Privacy</a>
-    <a href="/public/terms">Terms</a>
   </nav>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="swirls" aria-hidden="true"><i class="swirl a"></i><i class="swirl b"></i><i class="swirl c"></i></div>
     <img class="mark" src="/assets/logo.svg" alt="Jesus Worldwide rainbow cross logo" width="150" height="150">
@@ -41,7 +48,28 @@
     <p class="tagline">Spreading the Gospel through music</p>
     <p class="lead">A faith-driven music ministry from Ghana. Our sound blends Afro contemporary gospel rhythms with timeless biblical truths to uplift, inspire and draw hearts closer to God across every nation.</p>
     <a class="btn" href="https://www.youtube.com/@JesusIsWorldwide?sub_confirmation=1">Subscribe on YouTube</a>
-    <a class="btn ghost" href="https://www.youtube.com/@JesusIsWorldwide/videos">Watch our songs</a>
+    <a class="btn ghost" href="/library">Free library</a>
+  </section>
+
+  <section class="home-books" aria-labelledby="lib-h">
+    <div class="section-head">
+      <h2 id="lib-h">The free library</h2>
+      <a href="/library">See every title →</a>
+    </div>
+    <p style="color:var(--muted); margin:-6px 0 16px">Ebooks, Bible study guides, Bible stories, devotionals and printables. Free to download, print and share. No sign-up.</p>
+    <div class="books" id="home-books"><p class="count">Loading…</p></div>
+  </section>
+
+  <section class="band" aria-labelledby="give-h">
+    <h2 id="give-h">Faith that serves</h2>
+    <p>Our ministry reaches out to people in need in Ghana. If you would like to help, your gift goes to:</p>
+    <ul class="causes">
+      <li>The needy</li><li>The homeless</li><li>Widows</li><li>The sick</li><li>Orphans</li><li>People with cancer</li>
+    </ul>
+    <div class="btn-row">
+      <a class="btn" href="/donate">Support the work</a>
+      <a class="btn ghost" href="/campaigns">See the campaigns</a>
+    </div>
   </section>
 
   <div class="grid">
@@ -71,11 +99,31 @@
 
 <footer>
   <div class="links">
+    <a href="/library">Library</a>
+    <a href="/campaigns">Campaigns</a>
+    <a href="/donate">Give</a>
+    <a href="https://www.youtube.com/@JesusIsWorldwide/videos">Watch our songs</a>
     <a href="/public/privacypolicy">Privacy Policy</a>
     <a href="/public/terms">Terms of Service</a>
     <a href="mailto:jesusworldwide.hvn@gmail.com">Contact</a>
   </div>
-  <div class="foot-brand"><img src="/assets/logo.svg" alt="" width="24" height="24"> © 2026 Jesus Worldwide · Ghana</div>
+  <div class="foot-brand"><img src="/assets/logo.svg" alt="" width="24" height="24"> © <span data-year>2026</span> Jesus Worldwide · Ghana</div>
 </footer>
+<script>
+/* Home: four library titles (ready ones first, newest first). */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("home-books"), e = JW.esc;
+  JW.loadCatalog().then(function (res) {
+    var list = res.items.slice().sort(function (a, b) { return (b.ready - a.ready) || (b.written - a.written) || String(b.added || "").localeCompare(String(a.added || "")); }).slice(0, 4);
+    if (!list.length) throw new Error("empty");
+    box.innerHTML = list.map(function (i) {
+      return '<article class="book"><a class="book-link" href="/library/' + i.slug + '">' + JW.coverHtml(i) + "<h3>" + e(i.title) + "</h3></a>" +
+        '<div class="meta-row">' + (i.ready ? '<span class="pill free">Free download</span>' : '<span class="pill soon">' + (i.written ? "Download coming soon" : "Coming soon") + "</span>") + "</div></article>";
+    }).join("");
+  }).catch(function () {
+    box.innerHTML = '<p class="count">New titles are on the way. <a href="/library">Visit the library</a>.</p>';
+  });
+});
+</script>
 </body>
 </html>

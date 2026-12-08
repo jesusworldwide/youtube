@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your free download · Jesus Worldwide</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Free download from the Jesus Worldwide library.">
+<meta property="og:title" content="Free download · Jesus Worldwide Library">
+<meta property="og:description" content="Free Christian ebooks, Bible study guides and printables. No sign-up.">
+<meta property="og:image" content="https://jesusisworldwide.vercel.app/assets/og-library.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7871F">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/js/config.js"></script>
+<script src="/js/site.js"></script>
+</head>
+<body>
+<div class="bar"></div>
+<header>
+  <a class="brand" href="/" aria-label="Jesus Worldwide home">
+    <img src="/assets/logo.svg" alt="" width="44" height="44">
+    <span>Jesus Worldwide</span>
+  </a>
+  <nav aria-label="Main"><a href="/library">Library</a><a href="/donate" class="nav-give">Give</a></nav>
+</header>
+<main id="main" class="doc" style="text-align:center; padding-top: 30px">
+  <h1 id="h">Opening your free download…</h1>
+  <p class="meta" id="msg" aria-live="polite">One moment.</p>
+  <p id="actions"></p>
+  <noscript><p>Please <a href="/library">open the library</a> to download.</p></noscript>
+</main>
+<script>
+/* /download/<slug>[/<format>] → the title's current file link in content/library/catalog.json.
+   Video descriptions use these paths, so a file can move in Drive without breaking any link. */
+(function () {
+  var parts = location.pathname.replace(/^\/download\/?/, "").split("/").filter(Boolean);
+  var slug = (parts[0] || new URLSearchParams(location.search).get("item") || "").toLowerCase();
+  var fmt = (parts[1] || new URLSearchParams(location.search).get("format") || "").toUpperCase();
+  var $ = function (id) { return document.getElementById(id); };
+  var lib = "/library/" + encodeURIComponent(slug);
+  function fail(head, text) {
+    $("h").textContent = head;
+    $("msg").textContent = text;
+    $("actions").innerHTML = '<a class="btn" href="' + (slug ? lib : "/library") + '">' + (slug ? "See this title" : "Open the library") + '</a> <a class="btn ghost" href="/library">All titles</a>';
+  }
+  if (!slug) return fail("Choose a title", "Pick any title in the free library.");
+  JW.loadCatalog().then(function (res) {
+    var item = res.items.filter(function (i) { return i.slug === slug; })[0];
+    if (!item) return fail("We couldn’t find that title", "It may have a new name. Everything is still in the library.");
+    document.title = item.title + " · Free download · Jesus Worldwide";
+    if (!item.ready) return fail(item.written ? "The download for " + item.title + " is coming soon" : item.title + " is coming soon",
+      item.written ? "The book is finished and the free file will be up very soon." : "It is being written and checked. Watch for it on our channel.");
+    var link = item.links.filter(function (l) { return l.format === fmt; })[0] || item.links[0];
+    $("h").textContent = "Opening " + item.title + "…";
+    $("msg").textContent = "Your free " + link.format + " should start now. If it doesn’t, use the button below.";
+    $("actions").innerHTML = '<a class="btn" href="' + JW.esc(link.url) + '" rel="noopener">Download ' + JW.esc(link.format) + '</a> <a class="btn ghost" href="' + lib + '">Back to the title</a>';
+    if (res.sample) { $("msg").textContent += " (Local preview: sample link, not redirecting.)"; return; }
+    location.replace(link.url);
+  }).catch(function () { fail("The library is being prepared", "Please try again soon."); });
+})();
+</script>
+</body>
+</html>

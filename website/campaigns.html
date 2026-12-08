@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaigns · Jesus Worldwide</title>
+<meta name="description" content="Jesus Worldwide serves the needy, the homeless, widows, the sick, orphans and people with cancer in Ghana. See each cause and how your gift helps.">
+<link rel="canonical" href="https://jesusisworldwide.vercel.app/campaigns">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jesus Worldwide">
+<meta property="og:title" content="Campaigns · Jesus Worldwide">
+<meta property="og:description" content="The needy, the homeless, widows, the sick, orphans and people with cancer: the causes our ministry serves, and how you can help.">
+<meta property="og:image" content="https://jesusisworldwide.vercel.app/assets/og-campaigns.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://jesusisworldwide.vercel.app/campaigns">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7871F">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/js/config.js" defer></script>
+<script src="/js/site.js" defer></script>
+</head>
+<body class="wide">
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar"></div>
+<header>
+  <a class="brand" href="/" aria-label="Jesus Worldwide home">
+    <img src="/assets/logo.svg" alt="" width="44" height="44">
+    <span>Jesus Worldwide</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="/library">Library</a>
+    <a href="/campaigns" aria-current="page">Campaigns</a>
+    <a href="/donate" class="nav-give">Give</a>
+    <a href="https://www.youtube.com/@JesusIsWorldwide">YouTube</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="swirls" aria-hidden="true"><i class="swirl a"></i><i class="swirl b"></i></div>
+    <p class="eyebrow">Faith that serves</p>
+    <h1>Our <span class="script">Campaigns</span></h1>
+    <p class="lead">Jesus taught us to feed the hungry, take in the stranger and visit the sick. These are the people our ministry serves in Ghana. Choose a cause to give towards, or give where the need is greatest.</p>
+    <div class="btn-row">
+      <a class="btn" href="/donate">Give where it’s needed most</a>
+      <a class="btn ghost" href="mailto:jesusworldwide.hvn@gmail.com?subject=Campaigns">Ask us a question</a>
+    </div>
+  </section>
+
+  <div class="campaigns" id="campaigns" aria-live="polite">
+    <p class="empty">Loading campaigns…</p>
+  </div>
+  <noscript><p class="empty">We serve the needy, the homeless, widows, the sick, orphans and people with cancer. <a href="/donate">See how to give</a>.</p></noscript>
+
+  <section class="card wide" style="margin-top:28px">
+    <h2>Our promise to you</h2>
+    <ul>
+      <li>Gifts go to the cause you choose. Gifts with no cause go where the need is greatest.</li>
+      <li>We will share how gifts are used, on our channel and here, without exposing anyone’s private story. We never share a person’s photo or name without their permission.</li>
+      <li>Giving is always optional. The free library stays free for everyone.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/library">Library</a>
+    <a href="/campaigns">Campaigns</a>
+    <a href="/donate">Give</a>
+    <a href="/public/privacypolicy">Privacy Policy</a>
+    <a href="/public/terms">Terms of Service</a>
+    <a href="mailto:jesusworldwide.hvn@gmail.com">Contact</a>
+  </div>
+  <div class="foot-brand"><img src="/assets/logo.svg" alt="" width="24" height="24"> © <span data-year>2026</span> Jesus Worldwide · Ghana</div>
+</footer>
+<script>
+/* Cards come from /data/campaigns.json (website/data/campaigns.json). /campaigns/<slug> jumps to one. */
+document.addEventListener("DOMContentLoaded", function () {
+  var e = JW.esc, box = document.getElementById("campaigns");
+  fetch("/data/campaigns.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    var list = (d.campaigns || []).filter(function (c) { return c.slug && c.title; });
+    box.innerHTML = list.map(function (c) {
+      var open = String(c.status || "open").toLowerCase() === "open";
+      var own = JW.safeUrl(c.donate_url); // a cause's own giving link; otherwise /donate shows the main link with this cause noted
+      var give = !open ? '<span class="btn small pending" aria-disabled="true">Opening soon</span>'
+        : own ? '<a class="btn small" href="' + e(own) + '" target="_blank" rel="noopener">Give to this cause<span class="sr-only">: ' + e(c.title) + "</span></a>"
+        : '<a class="btn small" href="/donate?cause=' + encodeURIComponent(c.slug) + '">Give to this cause<span class="sr-only">: ' + e(c.title) + "</span></a>";
+      return '<article class="card campaign accent-' + e(c.accent || "orange") + '" id="' + e(c.slug) + '">' +
+        '<span class="pill' + (open ? "" : " soon") + '">' + (open ? "Open" : "Coming soon") + "</span>" +
+        "<h2>" + e(c.title) + "</h2>" +
+        '<p class="summary">' + e(c.summary) + "</p>" +
+        (c.verse ? "<blockquote><p style=\"margin:0\">“" + e(c.verse.text) + "”</p><cite>" + e(c.verse.ref) + " (KJV)</cite></blockquote>" : "") +
+        (c.help && c.help.length ? "<h3>What your help means</h3><ul>" + c.help.map(function (h) { return "<li>" + e(h) + "</li>"; }).join("") + "</ul>" : "") +
+        '<div class="btn-row">' + give +
+        '<button type="button" class="btn small ghost" data-share="' + e(c.slug) + '">Share</button></div>' +
+        "</article>";
+    }).join("") || '<p class="empty">Campaigns will appear here soon.</p>';
+
+    box.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-share]"); if (b) JW.copyLink(b, JW.cfg.siteUrl + "/campaigns/" + b.dataset.share);
+    });
+    var m = location.pathname.match(/^\/campaigns\/([a-z0-9-]+)/i);
+    var target = m ? m[1].toLowerCase() : location.hash.slice(1);
+    var el = target && document.getElementById(target);
+    if (el) {
+      el.classList.add("focus");
+      var t = el.querySelector("h2").textContent;
+      document.title = t + " · Campaigns · Jesus Worldwide";
+      el.scrollIntoView({ block: "start" });
+    }
+  }).catch(function () {
+    box.innerHTML = '<p class="empty">We serve the needy, the homeless, widows, the sick, orphans and people with cancer. <a href="/donate">See how to give</a>.</p>';
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+{
+  "_about": "One entry per cause. To add a campaign, copy an entry, give it a new slug, and keep verses KJV word for word. 'status' is 'open' or 'coming soon'. 'donate_url' (optional) overrides the main giving link in js/config.js for this cause only. No figures, names or stories unless they are real and the people involved agreed.",
+  "campaigns": [
+    {
+      "slug": "needy",
+      "title": "The needy",
+      "accent": "orange",
+      "status": "open",
+      "summary": "Families going without the basics: food, clean water and the small things that get a household through the week.",
+      "verse": {
+        "ref": "Proverbs 19:17",
+        "text": "He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again."
+      },
+      "help": [
+        "Food parcels and staple groceries",
+        "Clean water and basic household items",
+        "Prayer and a visit, not only a gift"
+      ],
+      "donate_url": ""
+    },
+    {
+      "slug": "homeless",
+      "title": "The homeless",
+      "accent": "red",
+      "status": "open",
+      "summary": "People sleeping rough or without a safe place to stay, who need a meal, warmth and someone who sees them.",
+      "verse": {
+        "ref": "Isaiah 58:7",
+        "text": "Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house? when thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh?"
+      },
+      "help": [
+        "Hot meals and drinking water",
+        "Clothing, blankets and toiletries",
+        "Help towards safe shelter where we can"
+      ],
+      "donate_url": ""
+    },
+    {
+      "slug": "widows",
+      "title": "Widows",
+      "accent": "purple",
+      "status": "open",
+      "summary": "Women who have lost their husbands and often their support with them. Scripture calls the church to stand with them.",
+      "verse": {
+        "ref": "James 1:27",
+        "text": "Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep himself unspotted from the world."
+      },
+      "help": [
+        "Food and household support",
+        "Help with school fees for their children",
+        "Visits, fellowship and prayer"
+      ],
+      "donate_url": ""
+    },
+    {
+      "slug": "the-sick",
+      "title": "The sick",
+      "accent": "teal",
+      "status": "open",
+      "summary": "People facing illness without the means to pay for care, medicine or the journey to a clinic.",
+      "verse": {
+        "ref": "Matthew 25:36",
+        "text": "Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me."
+      },
+      "help": [
+        "Help with medicine and hospital bills",
+        "Transport to treatment",
+        "Hospital visits and prayer"
+      ],
+      "donate_url": ""
+    },
+    {
+      "slug": "orphans",
+      "title": "Orphans",
+      "accent": "green",
+      "status": "open",
+      "summary": "Children who have lost one or both parents, and the homes and carers who look after them.",
+      "verse": {
+        "ref": "Psalm 68:5",
+        "text": "A father of the fatherless, and a judge of the widows, is God in his holy habitation."
+      },
+      "help": [
+        "School fees, uniforms and books",
+        "Food and clothing",
+        "Support for the homes that care for them"
+      ],
+      "donate_url": ""
+    },
+    {
+      "slug": "cancer",
+      "title": "People with cancer",
+      "accent": "blue",
+      "status": "open",
+      "summary": "Patients and families carrying the cost and the weight of cancer treatment.",
+      "verse": {
+        "ref": "Psalm 41:3",
+        "text": "The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness."
+      },
+      "help": [
+        "Help towards treatment and medicine",
+        "Transport and meals during treatment",
+        "Comfort, visits and prayer for the family"
+      ],
+      "donate_url": ""
+    }
+  ]
+}
